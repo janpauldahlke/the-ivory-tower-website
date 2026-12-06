@@ -7,9 +7,14 @@
 The Ivory Tower is a standalone desktop co-authoring studio (Electron + local Typst typesetting) designed for teachers (*Lehrkräfte*, bilingual German/English), academics, researchers, and serious writers. Instead of disposable chat threads, human and AI co-author directly on live A4/Letter pages with cryptographic source verification, deterministic SVG diagrams, strict peer-review mode, and Bring Your Own Model (BYOK).
 
 - **Website:** https://the-ivory-tower.app/
-- **Author:** Jan Paul Dahlke (https://github.com/janpauldahlke)
+- **Author:** Jan Paul Dahlke (https://github.com/janpauldahlke · https://www.linkedin.com/in/janpauldahlke/)
 - **Source Repository:** https://github.com/janpauldahlke/the-ivory-tower
-- **Desktop Downloads (GitHub Releases):** https://github.com/janpauldahlke/the-ivory-tower/releases/latest
+- **Desktop Downloads (`v0.2.6` GitHub Releases):**
+  - Release Page: https://github.com/janpauldahlke/the-ivory-tower/releases/tag/v0.2.6
+  - macOS (Apple Silicon `.dmg`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.2.6/IvoryTower-0.2.6-mac-arm64.dmg
+  - Linux (x86_64 `.AppImage`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.2.6/IvoryTower-0.2.6-linux-x86_64.AppImage
+  - Windows (x64 `.exe`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.2.6/IvoryTower-0.2.6-win-x64.exe
+  - Checksums: https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.2.6/SHA256SUMS.txt
 - **npm Package (TypeScript Contracts):** https://www.npmjs.com/package/the-ivory-tower (`0.2.6`)
 - **License:** MIT Open Source (free, no SaaS subscription, no telemetry, no tracking cookies)
 - **Platforms:** macOS (Apple Silicon `.dmg`), Linux (x86_64 `.AppImage`), Windows (`.exe` coming next)

@@ -5,173 +5,257 @@
       skip: "Skip to content",
       "nav.walkthroughs": "Walkthroughs",
       "nav.principles": "How It Works",
-      "nav.architecture": "Architecture",
+      "nav.setup": "Setup & Models",
       "nav.download": "Download",
       "nav.cta": "Download",
 
       "hero.eyebrow": "OPEN-SOURCE CO-AUTHORING STUDIO · MIT · v0.2.6",
       "hero.title": "Co-authoring without surrendering authorship.",
-      "hero.lead": "A calm, paper-first document, research & vector-plate studio for teachers, academics, and serious writers — built zero-fork on DeepSeek Harness (<code>dsh</code>).",
+      "hero.lead": "A paper-first writing, research, and diagram studio for teachers, academics, and serious writers. Edit directly on print-ready pages, keep every quote verified, and stay in full control of your words.",
       "hero.ctaDownload": "Download Desktop App",
       "hero.ctaTrailer": "Watch 45s Trailer",
-      "hero.trust1": "MIT Open Source",
-      "hero.trust2": "Local-First (macOS · Linux · Windows)",
-      "hero.trust3": "Bring Any Model (BYOK)",
-      "hero.trust4": "Zero Student PII & Zero Tracking",
+      "hero.trust1": "Free & MIT Open Source",
+      "hero.trust2": "macOS, Linux & Windows",
+      "hero.trust3": "Your Own AI Model (Local or Cloud)",
+      "hero.trust4": "Zero Tracking & No Student Data",
 
       "trailer.barTitle": "Studio Overview Trailer",
-      "trailer.barRight": "Galley · Fundus · Plates · Regisseur",
+      "trailer.barRight": "Paper · Sources · Diagrams · Peer Review",
       "trailer.playOverlay": "Play 45s Trailer",
 
       "walk.index": "01 — LIVE WALKTHROUGHS",
-      "walk.title": "Three real sessions, uncut on the sheet.",
-      "walk.lead": "Every demo below is captured directly from the desktop workbench in 1080p — showing live Typst typesetting, verified primary sources, vector plates, and strict peer review.",
+      "walk.title": "Three real sessions, right on the page.",
+      "walk.lead": "Every demo below is captured directly from the desktop studio in 1080p — showing print-ready pages, verified primary sources, clean diagrams, and strict peer review.",
       "walk.playOverlay": "Play Walkthrough",
-      "walk.t1.title": "Verified Research & Quote Provenance",
-      "walk.t1.sub": "Web Mission → Fundus SHA-256 → 3-sheet PDF",
-      "walk.t2.title": "Direct on Paper · Math, Plates & Word",
-      "walk.t2.sub": "Typst math, SVG plate, Accept & PDF, .DOCX",
+      "walk.t1.badge": "DE · Civics · Class 10",
+      "walk.t1.title": "Verified Research & Word-for-Word Quotes",
+      "walk.t1.sub": "Official sources → Local library → 3-page PDF",
+      "walk.t2.badge": "DE · Physics · Class 10",
+      "walk.t2.title": "Edit on Paper · Formulas, Diagrams & Word",
+      "walk.t2.sub": "Math, cycle diagram, 1-click accept & Word export",
+      "walk.t3.badge": "EN · Philosophy · Class 12/13",
       "walk.t3.title": "Strict Peer Review & Margin Notes",
-      "walk.t3.sub": "Rawls vs. Nozick, Review Lock & 📌 Notes",
+      "walk.t3.sub": "Rawls vs. Nozick, locked Review mode & 📌 Notes",
 
       "prin.index": "02 — HOW IT PROTECTS YOUR WORK",
-      "prin.title": "A quiet desk, never a slop factory.",
-      "prin.lead": "Standard chat tools treat documents like disposable text streams. The Ivory Tower separates drafting, source verification, visual plates, and editorial sign-off into calm, inspectable steps.",
-      "prin.c1.title": "Direct on Paper — Your Hand Stays Locked",
-      "prin.c1.body": "Click any block directly on the live A4/Letter Typst sheet to edit prose, tables, or math inside a floating Paper-Card (<code>0 ms</code>, zero AI calls). Anything you author locks to <code>origin: 'human'</code>; AI edits arrive as reviewable proposals with 1-click zero-LLM <strong>Accept &amp; PDF</strong>, plus clean <strong>.DOCX</strong> export.",
-      "prin.c2.title": "Cryptographic Quote Provenance",
-      "prin.c2.body": "Bounded web research (<code>discover → fetch → verify</code>) feeds a local SQLite FTS5 + SHA-256 vault indexing your <code>.docx</code>, <code>.odt</code>, <code>.pdf</code>, <code>.md</code>, <code>.csv</code>, and images. Primary-source quotes hydrate directly by <code>passageId</code> — catching silent AI paraphrasing or quote drift before you print.",
-      "prin.c3.title": "Deterministic Vector Plates & Strict Peer Review",
-      "prin.c3.body": "Generate crisp, print-grade SVG timelines, charts, causal flows, and worksheet exercises with zero garbled AI-image text. Switch the posture bar to <strong>Review</strong> (<em>Lektorat</em>) so the agent can attach non-printing <span class=\"pin-tag\">📌 Note</span> margin critiques right onto blocks without touching a single word.",
-      "prin.c4.title": "Bring Any Model & Honest Transparency",
-      "prin.c4.body": "Run local GPUs via <code>llama.cpp</code> / <code>Ollama</code>, institutional proxies, or OpenRouter/cloud APIs — zero vendor lock-in and zero student PII. Sheets carry an honest <strong>AI Draft</strong> (<code>eu-ai-draft</code>) footer until explicit human sign-off (<code>eu-ai-reviewed</code>), logged in a local SHA-256 hash-chained journal (<code>ledger.jsonl</code>).",
+      "prin.title": "A real desk, never a text factory.",
+      "prin.lead": "Standard chat tools treat documents like disposable text streams. The Ivory Tower separates drafting, source checking, diagrams, and final sign-off into clear steps that stay in your hands.",
+      "prin.c1.label": "On the Page",
+      "prin.c1.title": "Edit directly on the page — no silent rewrites",
+      "prin.c1.body": "When an AI regenerates a whole document, it quietly drifts and rewrites sentences you already nailed. Here you click any paragraph, table, or formula directly on the A4 sheet to edit it yourself. Your text stays locked: AI suggestions appear next to the block and only apply if you click <strong>Accept</strong>. Export anytime to print-ready <strong>PDF</strong> or editable <strong>Word</strong>.",
+      "prin.c2.label": "Sources & Quotes",
+      "prin.c2.title": "Verified sources and word-for-word quotes",
+      "prin.c2.body": "Search the web or drop your own PDFs, Word documents, notes, and images into your local library. Primary quotes are pulled verbatim from the saved original and checked automatically — catching silent paraphrasing or invented numbers before you ever print.",
+      "prin.c3.label": "Diagrams & Review",
+      "prin.c3.title": "Crisp diagrams and strict peer review",
+      "prin.c3.body": "Build sharp timelines, charts, process diagrams, and worksheet exercises that print cleanly with readable labels — never garbled AI image text. Switch to <strong>Review</strong> mode when you want critique: the AI attaches non-printing <span class=\"pin-tag\">📌 Note</span> margin comments right onto your sheet without changing a single word.",
+      "prin.c4.label": "Privacy & Trust",
+      "prin.c4.title": "EU AI Act labeling & full control over your data",
+      "prin.c4.body": "Your courses and documents stay on your own computer, with no student data ever required. Built with <strong>EU AI Act</strong> transparency in mind, AI-assisted sheets carry an honest <strong>AI Draft</strong> footer until you personally review and sign them off — and for private projects, you can turn the footer off anytime.",
 
-      "arch.index": "03 — ARCHITECTURE",
-      "arch.title": "Ten composable organs. Zero upstream fork.",
-      "arch.lead": "The Ivory Tower extends DeepSeek Harness (<code>dsh</code>) strictly through public plugin seams — keeping KV-cache hit rates above 91% and every course stored cleanly in plain local folders.",
+      "note.label": "A NOTE FROM THE AUTHOR",
+      "note.body": "<p>My partner of fifteen years is a teacher. Too many of her weekends disappeared into preparing lessons, worksheets, and source packets that had to be factually accurate and ready to hand out on Monday morning. Standard AI chats regenerate entire texts every time — introducing subtle drift, hallucinations, and an endless copy-paste loop.</p><p>So I built a paper workbench instead — a desk where you click directly on the page, co-edit naturally without the AI quietly rewriting your sentences, keep every quote tied to its real source, and export straight to print-ready PDF or editable Word. The honest short version? She didn't ask for a big engineering project. I built it so we'd get our weekends back.</p>",
+      "note.sig": "— Jan Paul Dahlke",
+      "note.support": "☕ Buy me a coffee on Ko-fi ↗",
+
+      "cases.index": "03 — BEYOND THE CLASSROOM",
+      "cases.title": "Built for lesson prep — at home on any desk.",
+      "cases.lead": "Whenever a project needs real sources, clean page layout, and your own voice intact, the same workbench fits naturally.",
+      "cases.c1.title": "Teachers & Lesson Prep",
+      "cases.c1.body": "Worksheets, verified primary-source packets, diagrams, and grading rubrics — formatted to A4 and ready for Monday morning.",
+      "cases.c2.title": "Students & Academic Writing",
+      "cases.c2.body": "Seminar handouts, literature reviews, and term papers grounded in your own PDFs, with word-for-word quotes and strict margin critique.",
+      "cases.c3.title": "Tabletop RPGs & Worldbuilding",
+      "cases.c3.body": "Campaign dossiers, faction timelines, and printable player handouts — kept consistent across months of sessions in your local archive.",
+      "cases.c4.title": "Reports & Long-Form Writing",
+      "cases.c4.body": "Research briefs, essays, and structured concepts where you co-edit directly on the page and export straight to PDF or Word.",
+
+      "setup.index": "04 — GETTING STARTED",
+      "setup.title": "Connect your own AI model in one minute.",
+      "setup.lead": "There is no Ivory Tower subscription or cloud account. You choose which AI model powers your desk — either a cloud provider via your own API key, a school/university endpoint, or a private local model on your own computer.",
+      "setup.s1.title": "Install & open the app",
+      "setup.s1.body": "Download the installer for macOS, Linux, or Windows below and launch The Ivory Tower. No terminal or extra setup is required.",
+      "setup.s2.title": "Add your API key in Settings → Models",
+      "setup.s2.body": "Open the gear icon (<strong>Settings → Models</strong>) and paste an API key from OpenRouter, OpenAI, Anthropic, or your institution — or point it to a local model running on your machine (e.g. Ollama or llama.cpp).",
+      "setup.s3.title": "Create a course & start writing",
+      "setup.s3.body": "Create your first course folder, drop in any source texts or PDFs you want to work with, and start co-authoring directly on the page.",
+
+      "dl.index": "05 — DOWNLOAD · v0.2.6",
+      "dl.title": "Download The Ivory Tower.",
+      "dl.lead": "Free, self-contained desktop apps hosted on GitHub Releases. Everything you need for layout and PDF export is already built in.",
+      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405 MB",
+      "dl.mac.desc": "Ready-to-open Mac app. Open the installer, drag The Ivory Tower to Applications, and start writing right away.",
+      "dl.mac.cta": "Download for macOS",
+      "dl.linux.sub": "Portable AppImage · 338 MB",
+      "dl.linux.desc": "Single portable file for Linux desktops. No package manager or extra dependencies needed — just launch and write.",
+      "dl.linux.cta": "Download for Linux",
+      "dl.win.sub": "Windows 10 & 11 · .exe · 345 MB",
+      "dl.win.desc": "Standard Windows installer — double-click to install. Everything required for PDF and Word export is bundled inside.",
+      "dl.win.cta": "Download for Windows",
+      "dl.meta.notes": "Release notes (v0.2.6)",
+      "dl.trust.summary": "First time opening on macOS or Windows? Read this quick note",
+      "dl.trust.body": "<p>Because The Ivory Tower is an independent MIT open-source project without paid Apple or Microsoft signing certificates yet, your operating system may show a standard \"unverified developer\" warning on the very first launch. Every line of source code and the automated GitHub Actions build pipeline are 100% public and inspectable, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS:</strong> Right-click the app in Applications and choose <strong>Open</strong> (or allow it once under <em>System Settings → Privacy &amp; Security → Open Anyway</em>).</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
+      "dl.support.title": "Free & MIT Open Source",
+      "dl.support.sub": "If The Ivory Tower saves you time, you can support independent development with a coffee.",
+      "dl.dev.title": "For Developers",
+      "dl.dev.sub": "Install the TypeScript contracts or inspect the open-source monorepo.",
+      "dl.dev.copy": "Copy",
+      "dl.dev.copied": "Copied",
+      "dl.dev.github": "Source on GitHub",
+
+      "arch.index": "06 — UNDER THE HOOD",
+      "arch.title": "Ten composable organs. Open architecture.",
+      "arch.lead": "For developers and IT teams: The Ivory Tower extends DeepSeek Harness (<code>dsh</code>) strictly through public plugin seams — keeping KV-cache hit rates above 91% and every course stored in plain local folders.",
       "arch.link": "Read the full architecture & TypeScript contracts on GitHub",
+      "arch.contrib.title": "Want to contribute?",
+      "arch.contrib.body": "Start with the <a href=\"https://github.com/janpauldahlke/the-ivory-tower#studio-laws\" target=\"_blank\" rel=\"noopener noreferrer\">Studio Laws &amp; Quickstart</a> in <code>README.md</code>, explore the 10 packages under <code>packages/</code>, and run <code>pnpm run ci</code> to verify all tests and bundle conformance before opening a PR or issue.",
       "arch.r1.k": "Shell & Desktop",
       "arch.r1.v": "Self-contained Electron desktop app + Paper & Ink workspace organized by Courses (<code>~/IvoryTower/Courses/</code>).",
       "arch.r2.k": "Control & Memory",
       "arch.r2.v": "<code>Plan · Build · Review</code> posture guard (<code>dsh-regisseur</code>) + EN/DE language-preserving session compaction.",
       "arch.r3.k": "Page & Plates",
-      "arch.r3.v": "Local Typst A4/Letter proofing (<code>70/30 · 50/50 · Full View</code>), <code>.PDF</code> &amp; <code>.DOCX</code> export, and deterministic SVG plates.",
+      "arch.r3.v": "Local Typst A4/Letter proofing (<code>origin: 'human'</code> proposal lock), <code>.PDF</code> &amp; <code>.DOCX</code> export, and deterministic SVG plates.",
       "arch.r4.k": "Knowledge & Archive",
-      "arch.r4.v": "SSRF-guarded Web Missions + local SQLite FTS5 &amp; SHA-256 source vault (<code>dsh-fundus</code>).",
+      "arch.r4.v": "SSRF-guarded Web Missions + local SQLite FTS5 &amp; SHA-256 vault (<code>dsh-fundus</code>) with <code>passageId</code> quote hydration.",
       "arch.r5.k": "Editorial Journal",
-      "arch.r5.v": "Zero-prompt-token SHA-256 hash-chained activity ledger (<code>dsh-morgue</code>) with point-in-time replay.",
-
-      "dl.index": "04 — DOWNLOAD · v0.2.6",
-      "dl.title": "Install the desktop studio.",
-      "dl.lead": "Self-contained 1-click installers hosted directly on GitHub Releases — no Node.js, Python, or terminal required. Bring your own local or cloud model key.",
-      "dl.mac.sub": "Apple Silicon · .dmg",
-      "dl.mac.desc": "Self-contained desktop bundle for M1–M4 Macs. Stores courses cleanly outside iCloud/TCC in <code>~/IvoryTower/</code>.",
-      "dl.mac.cta": "Download for macOS",
-      "dl.linux.sub": "x86_64 · .AppImage",
-      "dl.linux.desc": "Single portable AppImage bundling the full studio runtime and local Typst proofing engine.",
-      "dl.linux.cta": "Download .AppImage",
-      "dl.win.badge": "Coming next",
-      "dl.win.sub": "x64 Installer · .exe",
-      "dl.win.desc": "Native Windows installer target is next in line on GitHub Releases. Follow releases for the drop.",
-      "dl.win.cta": "View GitHub Releases",
-      "dl.dev.title": "Developers &amp; <code>dsh</code> Users",
-      "dl.dev.sub": "Install the TypeScript contracts or inspect the 11-package monorepo.",
-      "dl.dev.copy": "Copy",
-      "dl.dev.copied": "Copied",
-      "dl.dev.github": "Source on GitHub",
+      "arch.r5.v": "Zero-prompt-token SHA-256 hash-chained journal (<code>dsh-morgue</code> / <code>ledger.jsonl</code>) + <code>eu-ai-draft</code> → <code>eu-ai-reviewed</code> sign-off.",
 
       "footer.tagline": "Co-authoring without surrendering authorship.",
+      "footer.support": "Support (Ko-fi)",
       "footer.releases": "Releases",
       "footer.license": "MIT License",
+      "footer.legal": "Impressum & Privacy",
       "footer.privacy": "Zero cookies · Zero tracking · Zero third-party requests",
-      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · Built zero-fork on DeepSeek Harness (dsh) · MIT"
+      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">MIT</a> · <a href=\"llms.txt\">llms.txt</a>"
     },
 
     de: {
-      pageTitle: "The Ivory Tower — Gemeinsam schreiben, ohne die eigene Handschrift abzugeben",
+      pageTitle: "The Ivory Tower — Gemeinsam schreiben, ohne die Autorschaft aus der Hand zu geben",
       skip: "Zum Inhalt springen",
       "nav.walkthroughs": "Praxis-Demos",
       "nav.principles": "Funktionsweise",
-      "nav.architecture": "Architektur",
+      "nav.setup": "Einrichtung",
       "nav.download": "Download",
       "nav.cta": "Download",
 
-      "hero.eyebrow": "OPEN-SOURCE-CO-AUTHORING-STUDIO · MIT · v0.2.6",
-      "hero.title": "Gemeinsam schreiben, ohne die eigene Handschrift abzugeben.",
-      "hero.lead": "Ein ruhiges, papierbasiertes Dokumenten-, Recherche- & Vektor-Bildtafel-Studio für Lehrkräfte, Wissenschaft und seriöses Schreiben — zero-fork auf DeepSeek Harness (<code>dsh</code>).",
+      "hero.eyebrow": "OPEN-SOURCE-SCHREIBSTUDIO · MIT · v0.2.6",
+      "hero.title": "Gemeinsam schreiben, ohne die Autorschaft aus der Hand zu geben.",
+      "hero.lead": "Ein papierbasiertes Schreib-, Recherche- und Grafikstudio für Lehrkräfte, Wissenschaft und seriöses Arbeiten. Direkt auf druckfertigen Seiten schreiben, Quellen verlässlich prüfen und jederzeit die volle Kontrolle über den eigenen Text behalten.",
       "hero.ctaDownload": "Desktop-App herunterladen",
       "hero.ctaTrailer": "45s-Trailer ansehen",
-      "hero.trust1": "MIT Open Source",
-      "hero.trust2": "Lokal-zuerst (macOS · Linux · Windows)",
-      "hero.trust3": "Jedes Modell (BYOK)",
-      "hero.trust4": "Keine Schülerdaten & kein Tracking",
+      "hero.trust1": "Kostenlos & MIT Open Source",
+      "hero.trust2": "macOS, Linux & Windows",
+      "hero.trust3": "Eigenes KI-Modell (lokal oder Cloud)",
+      "hero.trust4": "Kein Tracking & keine Schülerdaten",
 
       "trailer.barTitle": "Studio-Trailer im Überblick",
-      "trailer.barRight": "Setzerei · Fundus · Bildtafeln · Regisseur",
+      "trailer.barRight": "Papier · Quellen · Schaubilder · Lektorat",
       "trailer.playOverlay": "45s-Trailer abspielen",
 
       "walk.index": "01 — PRAXIS-DEMOS",
-      "walk.title": "Drei echte Sitzungen — direkt auf dem A4-Bogen.",
-      "walk.lead": "Jede Demo unten wurde direkt aus der Desktop-App in 1080p aufgenommen — mit lokalem Typst-Satz, geprüften Primärquellen, Vektor-Bildtafeln und striktem Lektorat.",
+      "walk.title": "Drei echte Sitzungen, direkt auf dem A4-Bogen.",
+      "walk.lead": "Jede Demo unten wurde direkt aus der Desktop-App in 1080p aufgenommen — mit druckfertigen Bögen, geprüften Primärquellen, klaren Schaubildern und striktem Lektorat.",
       "walk.playOverlay": "Demo abspielen",
-      "walk.t1.title": "Verifizierte Recherche & Quellen-Nachweis",
-      "walk.t1.sub": "Web Mission → Fundus SHA-256 → 3-Bogen-PDF",
-      "walk.t2.title": "Direkt aufs Papier · Mathe, Bildtafel & Word",
-      "walk.t2.sub": "Typst-Formeln, SVG-Kreislauf, Übernehmen & .DOCX",
-      "walk.t3.title": "Striktes Lektorat & Randnotizen (EN)",
-      "walk.t3.sub": "Rawls vs. Nozick, Prüfmodus & 📌 Randnotizen",
+      "walk.t1.badge": "DE · Politik · Klasse 10",
+      "walk.t1.title": "Geprüfte Recherche & wortgetreue Zitate",
+      "walk.t1.sub": "Amtliche Quellen → Lokale Bibliothek → 3-Seiten-PDF",
+      "walk.t2.badge": "DE · Physik · Klasse 10",
+      "walk.t2.title": "Direkt auf dem Blatt · Formeln, Schaubild & Word",
+      "walk.t2.sub": "Mathe-Formeln, Kreislauf-Grafik, 1-Klick-Übernahme & Word",
+      "walk.t3.badge": "EN · Philosophie · Klasse 12/13",
+      "walk.t3.title": "Striktes Lektorat & Randnotizen",
+      "walk.t3.sub": "Rawls vs. Nozick, geschützter Prüfmodus & 📌 Notizen",
 
       "prin.index": "02 — SO SCHÜTZT ES IHRE ARBEIT",
-      "prin.title": "Ein ruhiger Schreibtisch, keine Fließband-KI.",
-      "prin.lead": "Übliche Chat-Oberflächen behandeln Texte wie Wegwerf-Streams. The Ivory Tower trennt Entwurf, Quellenprüfung, Bildtafeln und menschliche Freigabe in klare, prüfbare Schritte.",
-      "prin.c1.title": "Direkt aufs Papier — Ihre Hand bleibt geschützt",
-      "prin.c1.body": "Klicken Sie direkt auf jeden Block des A4-Bogens, um Text, Tabellen oder Formeln in einer Paper-Card zu ändern (<code>0 ms</code>, null KI-Aufrufe). Ihre Absätze bleiben als <code>origin: 'human'</code> geschützt; KI-Vorschläge erscheinen direkt am Block mit 1-Klick <strong>Übernehmen &amp; PDF</strong> sowie sauberem <strong>.DOCX</strong>-Export.",
-      "prin.c2.title": "Kryptografischer Zitat-Nachweis",
-      "prin.c2.body": "Begrenzte Web-Recherchen (<code>discover → fetch → verify</code>) speisen ein lokales SQLite-FTS5- &amp; SHA-256-Archiv für Ihre <code>.docx</code>-, <code>.odt</code>-, <code>.pdf</code>-, <code>.md</code>-, <code>.csv</code>-Dateien und Bilder. Primärzitate werden direkt per <code>passageId</code> übernommen — stilles Umformulieren wird vor dem Druck abgefangen.",
-      "prin.c3.title": "Deterministische Vektor-Bildtafeln & Striktes Lektorat",
-      "prin.c3.body": "Erstellen Sie gestochen scharfe SVG-Zeitstrahlen, Diagramme, Kreisläufe und Arbeitsblatt-Aufgaben — ganz ohne verzerrten KI-Bildtext. Im Modus <strong>Prüfen (Lektorat)</strong> heftet die KI nicht druckende <span class=\"pin-tag\">📌 Notizen</span> direkt an Blöcke, ohne ein einziges Wort zu verändern.",
-      "prin.c4.title": "Jedes Modell (BYOK) & Ehrliche Transparenz",
-      "prin.c4.body": "Läuft mit lokalen GPUs (<code>llama.cpp</code> / <code>Ollama</code>), Schul- oder Hochschul-Proxys sowie OpenRouter/Cloud-APIs — ohne Schülerdaten. Jedes Blatt trägt ehrlich den Hinweis <strong>KI-Entwurf</strong> (<code>eu-ai-draft</code>) bis zur bewussten Freigabe (<code>eu-ai-reviewed</code>), protokolliert im lokalen SHA-256-Journal (<code>ledger.jsonl</code>).",
+      "prin.title": "Ein echter Schreibtisch, keine Textfabrik.",
+      "prin.lead": "Übliche Chat-Oberflächen behandeln Dokumente wie Wegwerf-Texte. The Ivory Tower trennt Schreiben, Quellenprüfung, Schaubilder und Freigabe in klare, überschaubare Schritte.",
+      "prin.c1.label": "Auf dem Bogen",
+      "prin.c1.title": "Direkt auf dem Blatt schreiben — kein stilles Umschreiben",
+      "prin.c1.body": "Wenn eine KI ein ganzes Dokument neu ausgibt, schleicht sich schleichender Drift ein und gute Sätze werden still verändert. Hier klicken Sie direkt auf jeden Absatz, jede Tabelle oder Formel auf dem A4-Bogen. Ihr Text bleibt geschützt: KI-Vorschläge erscheinen direkt am Abschnitt und greifen erst per Klick auf <strong>Übernehmen</strong>. Export jederzeit als <strong>PDF</strong> oder <strong>Word</strong>.",
+      "prin.c2.label": "Quellen & Zitate",
+      "prin.c2.title": "Geprüfte Quellen und wortgetreue Zitate",
+      "prin.c2.body": "Recherchieren Sie gezielt im Web oder legen Sie eigene PDFs, Word-Dateien, Notizen und Bilder in Ihrer lokalen Bibliothek ab. Originalzitate werden wortgetreu aus der gespeicherten Quelle übernommen und automatisch abgeglichen — so werden stilles Umformulieren oder erfundene Zahlen vor dem Druck abgefangen.",
+      "prin.c3.label": "Grafiken & Lektorat",
+      "prin.c3.title": "Klare Schaubilder und striktes Lektorat",
+      "prin.c3.body": "Erstellen Sie gestochen scharfe Zeitstrahlen, Diagramme, Kreisläufe und Arbeitsblatt-Aufgaben mit sauber lesbarer Beschriftung — ganz ohne verzerrten KI-Bildtext. Im Modus <strong>Prüfen (Lektorat)</strong> heftet die KI nicht druckende <span class=\"pin-tag\">📌 Notizen</span> direkt an Ihr Blatt, ohne ein einziges Wort zu verändern.",
+      "prin.c4.label": "Datenschutz & Transparenz",
+      "prin.c4.title": "EU-AI-Act-Kennzeichnung & volle Datenkontrolle",
+      "prin.c4.body": "Ihre Kurse und Dokumente bleiben auf Ihrem eigenen Computer; Schülerdaten werden nie benötigt. Mit Blick auf die <strong>EU-AI-Act-Kennzeichnungspflicht</strong> tragen KI-gestützte Bögen ehrlich den Hinweis <strong>KI-Entwurf</strong>, bis Sie sie persönlich prüfen und freigeben — für private Projekte lässt sich die Fußzeile jederzeit abschalten.",
 
-      "arch.index": "03 — ARCHITEKTUR",
-      "arch.title": "Zehn modulare Bausteine. Null Upstream-Fork.",
-      "arch.lead": "The Ivory Tower erweitert DeepSeek Harness (<code>dsh</code>) ausschließlich über saubere Plugin-Schnittstellen — mit über 91 % KV-Cache-Trefferquote und lokaler Kurs-Ablage.",
+      "note.label": "EINE KURZE NOTIZ VOM AUTOR",
+      "note.body": "<p>Meine Partnerin ist seit vielen Jahren Lehrerin — und viel zu viele Wochenenden gingen dafür drauf, Arbeitsblätter, Stundenentwürfe und Quellenbögen vorzubereiten, die fachlich stimmen und am Montag druckfertig auf dem Tisch liegen müssen. Normale KI-Chats generieren bei jeder Änderung ganze Texte neu — dabei schleichen sich Drift, Halluzinationen und eine endlose Kopier-Schleife ein.</p><p>Also habe ich stattdessen einen Papier-Schreibtisch gebaut: direkt auf das Blatt klicken, natürlich gemeinsam redigieren ohne stilles Umschreiben, Zitate sauber belegen und am Ende direkt als druckfertiges PDF oder editierbare Word-Datei exportieren. Die ehrliche Kurzfassung? Sie hat kein großes Technikprojekt bestellt — ich habe es gebaut, damit wir unsere Wochenenden zurückbekommen.</p>",
+      "note.sig": "— Jan Paul Dahlke",
+      "note.support": "☕ Kaffee auf Ko-fi spendieren ↗",
+
+      "cases.index": "03 — WOFÜR ES GENUTZT WIRD",
+      "cases.title": "Für den Unterricht gebaut — vielseitig auf jedem Schreibtisch.",
+      "cases.lead": "Überall dort, wo echte Quellen, sauberes Seitenlayout und die eigene Stimme zählen, funktioniert derselbe Arbeitsplatz.",
+      "cases.c1.title": "Lehrkräfte & Unterricht",
+      "cases.c1.body": "Arbeitsblätter, geprüfte Quellenbögen, Schaubilder und Erwartungshorizonte — direkt im A4-Format für Montagmorgen.",
+      "cases.c2.title": "Studium & Wissenschaft",
+      "cases.c2.body": "Seminar-Handouts, Literaturüberblicke und Hausarbeiten auf Basis eigener PDFs — mit wortgetreuen Zitaten und präzisem Lektorat.",
+      "cases.c3.title": "Pen-&-Paper-RPGs & Kampagnen",
+      "cases.c3.body": "Kampagnen-Dossiers, Zeitstrahlen und druckbare Handouts für Spieler — über Monate hinweg konsistent im lokalen Archiv.",
+      "cases.c4.title": "Berichte, Konzepte & Sachbuch",
+      "cases.c4.body": "Analysen, Essays und strukturierte Konzepte, die Sie direkt auf dem Blatt redigieren und als PDF oder Word exportieren.",
+
+      "setup.index": "04 — ERSTE SCHRITTE",
+      "setup.title": "In einer Minute mit Ihrem KI-Modell verbinden.",
+      "setup.lead": "Es gibt kein Ivory-Tower-Abo und kein Benutzerkonto. Sie entscheiden selbst, welches KI-Modell Ihren Schreibtisch antreibt — per eigenem API-Schlüssel, über einen Schul- oder Hochschulzugang oder mit einem lokalen Modell auf Ihrem eigenen Rechner.",
+      "setup.s1.title": "App installieren & öffnen",
+      "setup.s1.body": "Laden Sie unten die passende Version für macOS, Linux oder Windows herunter und starten Sie The Ivory Tower. Kein Terminal und keine Zusatzprogramme nötig.",
+      "setup.s2.title": "API-Schlüssel unter Einstellungen → Modelle eintragen",
+      "setup.s2.body": "Öffnen Sie das Zahnrad-Symbol (<strong>Einstellungen → Modelle</strong>) und fügen Sie Ihren Schlüssel von OpenRouter, OpenAI, Anthropic oder Ihrer Einrichtung ein — oder verbinden Sie ein lokales Modell (z. B. Ollama oder llama.cpp).",
+      "setup.s3.title": "Kurs anlegen & losschreiben",
+      "setup.s3.body": "Legen Sie Ihren ersten Kursordner an, ziehen Sie gewünschte Quellentexte oder PDFs hinein und arbeiten Sie direkt auf dem fertigen A4-Bogen.",
+
+      "dl.index": "05 — DOWNLOAD · v0.2.6",
+      "dl.title": "The Ivory Tower herunterladen.",
+      "dl.lead": "Kostenlose, eigenständige Desktop-Apps direkt über GitHub Releases. Alles für Satz, Schaubilder und PDF-Export ist bereits eingebaut.",
+      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405 MB",
+      "dl.mac.desc": "Fertige Mac-App: Datei öffnen, The Ivory Tower in den Programme-Ordner ziehen und direkt losschreiben.",
+      "dl.mac.cta": "Für macOS laden",
+      "dl.linux.sub": "Portables AppImage · 338 MB",
+      "dl.linux.desc": "Eine einzelne portable Datei für Linux-Desktops — ohne Paketmanager oder Zusatzinstallation einfach starten.",
+      "dl.linux.cta": "Für Linux laden",
+      "dl.win.sub": "Windows 10 & 11 · .exe · 345 MB",
+      "dl.win.desc": "Klassischer Windows-Installer — doppelklicken und installieren. Alles für PDF- und Word-Export ist bereits enthalten.",
+      "dl.win.cta": "Für Windows laden",
+      "dl.meta.notes": "Release Notes (v0.2.6)",
+      "dl.trust.summary": "Erster Start unter macOS oder Windows? Kurzer Hinweis",
+      "dl.trust.body": "<p>Da The Ivory Tower ein unabhängiges MIT-Open-Source-Projekt ohne kostenpflichtige Apple- oder Microsoft-Signierzertifikate ist, zeigt Ihr Betriebssystem beim allerersten Start eventuell eine Standard-Warnung („nicht verifizierter Entwickler“). Der gesamte Quellcode sowie die automatische GitHub-Actions-Build-Pipeline sind zu 100 % öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS:</strong> Rechtsklick auf die App im Programme-Ordner → <strong>Öffnen</strong> (oder einmalig freigeben unter <em>Systemeinstellungen → Datenschutz &amp; Sicherheit → Dennoch öffnen</em>).</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
+      "dl.support.title": "Kostenlos & MIT Open Source",
+      "dl.support.sub": "Wenn The Ivory Tower Ihnen Zeit spart, können Sie die unabhängige Entwicklung gern mit einem Kaffee unterstützen.",
+      "dl.dev.title": "Für Entwickler",
+      "dl.dev.sub": "TypeScript-Verträge installieren oder das Open-Source-Monorepo ansehen.",
+      "dl.dev.copy": "Kopieren",
+      "dl.dev.copied": "Kopiert",
+      "dl.dev.github": "Quellcode auf GitHub",
+
+      "arch.index": "06 — UNTER DER HAUBE",
+      "arch.title": "Zehn modulare Bausteine. Offene Architektur.",
+      "arch.lead": "Für Entwickler und IT-Teams: The Ivory Tower erweitert DeepSeek Harness (<code>dsh</code>) ausschließlich über öffentliche Plugin-Schnittstellen — mit über 91 % KV-Cache-Trefferquote und lokaler Kurs-Ablage.",
       "arch.link": "Vollständige Architektur & TypeScript-Verträge auf GitHub lesen",
+      "arch.contrib.title": "Mitwirken & Beitragen",
+      "arch.contrib.body": "Einstieg über die <a href=\"https://github.com/janpauldahlke/the-ivory-tower#studio-laws\" target=\"_blank\" rel=\"noopener noreferrer\">Studio Laws &amp; Quickstart</a> in der <code>README.md</code>, die 10 Pakete unter <code>packages/</code> ansehen und vor einem Pull Request oder Issue mit <code>pnpm run ci</code> alle Tests und Konformitätsprüfungen lokal prüfen.",
       "arch.r1.k": "Shell & Desktop",
       "arch.r1.v": "Eigenständige Electron-Desktop-App + Paper-&-Ink-Arbeitsplatz nach Kursen organisiert (<code>~/IvoryTower/Courses/</code>).",
       "arch.r2.k": "Steuerung & Gedächtnis",
       "arch.r2.v": "<code>Planen · Schreiben · Prüfen</code>-Schalter (<code>dsh-regisseur</code>) + sprachwahrende Sitzungs-Kompaktierung (DE/EN).",
       "arch.r3.k": "Setzerei & Bildtafeln",
-      "arch.r3.v": "Lokaler Typst-A4-Satz (<code>70/30 · 50/50 · Vollbild</code>), <code>.PDF</code>- &amp; <code>.DOCX</code>-Export sowie deterministische SVG-Bildtafeln.",
+      "arch.r3.v": "Lokaler Typst-A4-Satz (<code>origin: 'human'</code>-Vorschlagsschutz), <code>.PDF</code>- &amp; <code>.DOCX</code>-Export sowie deterministische SVG-Bildtafeln.",
       "arch.r4.k": "Wissen & Fundus",
-      "arch.r4.v": "SSRF-geschützte Web Missions + lokales SQLite-FTS5- &amp; SHA-256-Quellenarchiv (<code>dsh-fundus</code>).",
+      "arch.r4.v": "SSRF-geschützte Web Missions + lokales SQLite-FTS5- &amp; SHA-256-Archiv (<code>dsh-fundus</code>) mit <code>passageId</code>-Zitatabgleich.",
       "arch.r5.k": "Redaktionsarchiv",
-      "arch.r5.v": "Tokenfreies, SHA-256-verkettetes Aktivitätsjournal (<code>dsh-morgue</code>) mit exakter Nachvollziehbarkeit.",
+      "arch.r5.v": "Tokenfreies, SHA-256-verkettetes Aktivitätsjournal (<code>dsh-morgue</code> / <code>ledger.jsonl</code>) + <code>eu-ai-draft</code> → <code>eu-ai-reviewed</code>-Freigabe.",
 
-      "dl.index": "04 — DOWNLOAD · v0.2.6",
-      "dl.title": "Desktop-Studio installieren.",
-      "dl.lead": "Eigenständige 1-Klick-Installer direkt über GitHub Releases — kein Node.js, Python oder Terminal nötig. Einfach eigenen lokalen oder Cloud-Modellschlüssel verbinden.",
-      "dl.mac.sub": "Apple Silicon · .dmg",
-      "dl.mac.desc": "Eigenständiges Desktop-Paket für M1–M4 Macs. Legt Kurse sauber außerhalb von iCloud/TCC in <code>~/IvoryTower/</code> ab.",
-      "dl.mac.cta": "Für macOS laden",
-      "dl.linux.sub": "x86_64 · .AppImage",
-      "dl.linux.desc": "Einzelnes portables AppImage mit komplettem Studio-Runtime und lokalem Typst-Satzsystem.",
-      "dl.linux.cta": ".AppImage laden",
-      "dl.win.badge": "Folgt in Kürze",
-      "dl.win.sub": "x64 Installer · .exe",
-      "dl.win.desc": "Der native Windows-Installer folgt als Nächstes auf GitHub Releases.",
-      "dl.win.cta": "GitHub Releases öffnen",
-      "dl.dev.title": "Entwickler &amp; <code>dsh</code>-Nutzer",
-      "dl.dev.sub": "TypeScript-Verträge installieren oder das 11-Paket-Monorepo ansehen.",
-      "dl.dev.copy": "Kopieren",
-      "dl.dev.copied": "Kopiert",
-      "dl.dev.github": "Quellcode auf GitHub",
-
-      "footer.tagline": "Gemeinsam schreiben, ohne die eigene Handschrift abzugeben.",
+      "footer.tagline": "Gemeinsam schreiben, ohne die Autorschaft aus der Hand zu geben.",
+      "footer.support": "Unterstützen (Ko-fi)",
       "footer.releases": "Releases",
       "footer.license": "MIT-Lizenz",
+      "footer.legal": "Impressum & Datenschutz",
       "footer.privacy": "Keine Cookies · Kein Tracking · Keine Drittanbieter-Anfragen",
-      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · Zero-Fork auf DeepSeek Harness (dsh) · MIT"
+      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">MIT</a> · <a href=\"llms.txt\">llms.txt</a>"
     }
   };
 
@@ -181,80 +265,81 @@
       poster: "assets/posters/v2-01.jpg",
       tag: "Art. 1 & Art. 20 GG",
       en: {
-        title: "Verified Research & Quote Provenance",
-        meta: "DE · Politik 10 · 1:33 · 1080p",
-        desc: "The agent retrieves the official German Basic Law (Art. 1 & Art. 20 GG) through a bounded Web Mission, indexes both statutes locally in Fundus, hydrates verbatim quotes by cryptographic <code>passageId</code>, and exports a 3-sheet teaching packet.",
+        title: "Verified Research & Word-for-Word Quotes",
+        meta: "DE · Civics · Class 10 · 1:33",
+        desc: "The studio looks up the official text of the German Basic Law (Art. 1 & Art. 20 GG), saves both sources to your local library, pulls the quotes word-for-word without silent rewriting, and prepares a complete 3-page lesson packet.",
         highlights: [
-          "Bounded web research (<code>discover → fetch → verify</code>) with deterministic citation checks",
-          "Zero-transcription <code>passageId</code> verbatim hydration catches silent AI paraphrasing",
-          "3-sheet A4 Typst packet: source sheet, student worksheet &amp; teacher rubric"
+          "Guided web research checks that every source and figure actually appears on the page",
+          "Primary quotes are inserted verbatim from the saved original — no silent paraphrasing",
+          "Ready-to-print 3-page packet: source sheet, student worksheet &amp; teacher guide"
         ]
       },
       de: {
-        title: "Verifizierte Recherche & Quellen-Nachweis",
-        meta: "DE · Politik 10 · 1:33 · 1080p",
-        desc: "Die KI ruft die amtliche Textfassung von Art. 1 und Art. 20 GG über eine begrenzte Web Mission ab, archiviert beide Quellen lokal im Fundus, übernimmt Originalzitate wortgetreu per <code>passageId</code> und exportiert ein 3-Bogen-Materialpaket.",
+        title: "Geprüfte Recherche & wortgetreue Zitate",
+        meta: "DE · Politik · Klasse 10 · 1:33",
+        desc: "Das Studio ruft die amtliche Textfassung von Art. 1 und Art. 20 GG ab, speichert beide Quellen lokal in der Bibliothek, übernimmt die Zitate wortgetreu ohne stilles Umformulieren und erstellt ein komplettes 3-Seiten-Materialpaket.",
         highlights: [
-          "Begrenzte Web-Recherche (<code>discover → fetch → verify</code>) mit deterministischer Quellenprüfung",
-          "Wortgetreue <code>passageId</code>-Übernahme verhindert stilles Umformulieren",
-          "3-Bogen-A4-Paket: Quellenbogen, Arbeitsblatt &amp; Erwartungshorizont"
+          "Gezielte Web-Recherche prüft, dass jede Quelle und Zahl wirklich auf der Seite steht",
+          "Originalzitate werden wortgetreu aus der gespeicherten Quelle übernommen",
+          "Druckfertiges 3-Seiten-Paket: Quellenbogen, Arbeitsblatt &amp; Erwartungshorizont"
         ]
       }
     },
     "v2-02": {
       src: "assets/videos/v2-02-de-physik-direkt-aufs-papier.mp4",
       poster: "assets/posters/v2-02.jpg",
-      tag: "COP · SVG Plate · .DOCX",
+      tag: "Physics · PDF & Word",
       en: {
-        title: "Direct on Paper · Math, Plates & Word Export",
-        meta: "DE · Physik 10 · 2:08 · 1080p",
-        desc: "A Grade 10 physics heat-pump worksheet built live with Typst equations and a deterministic SVG cycle diagram. Click directly on the A4 paper to edit in your own hand, review an AI proposal with 1-click <strong>Accept &amp; PDF</strong>, and export editable <code>.DOCX</code>.",
+        title: "Edit on Paper · Formulas, Diagrams & Word",
+        meta: "DE · Physics · Class 10 · 2:08",
+        desc: "A Class 10 physics heat-pump worksheet with clean math formulas and a crisp cycle diagram. Click directly on the page to edit in your own hand, accept an AI suggestion with one click, and export both print-ready PDF and editable Word.",
         highlights: [
-          "Live Typst math (<code>COP = Q_heiz / W_el</code>) + deterministic SVG heat-pump cycle plate",
-          "Click directly on the A4 sheet to edit (<code>origin: 'human'</code>) — never overwritten by AI",
-          "1-click zero-LLM <strong>Accept &amp; PDF</strong>, human sign-off footer &amp; editable Word (<code>.docx</code>)"
+          "Clean math formulas and a sharp, print-ready heat-pump cycle diagram",
+          "Click directly on the sheet to edit your own sentences — never overwritten by the AI",
+          "One-click proposal review, personal sign-off footer &amp; editable Word export"
         ]
       },
       de: {
-        title: "Direkt aufs Papier · Mathe, Bildtafel & Word-Export",
-        meta: "DE · Physik 10 · 2:08 · 1080p",
-        desc: "Ein Physik-Arbeitsblatt (Klasse 10) zur Wärmepumpe mit Typst-Formeln und deterministischer SVG-Kreislauf-Bildtafel. Direkt auf dem A4-Bogen selbst editieren („Eigene Hand“), KI-Vorschlag per 1-Klick <strong>Übernehmen &amp; PDF</strong> prüfen und als <code>.DOCX</code> exportieren.",
+        title: "Direkt auf dem Blatt · Formeln, Schaubild & Word",
+        meta: "DE · Physik · Klasse 10 · 2:08",
+        desc: "Ein Physik-Arbeitsblatt (Klasse 10) zur Wärmepumpe mit sauber gesetzten Formeln und klarem Kreislauf-Schaubild. Direkt auf dem A4-Bogen selbst editieren, KI-Vorschlag per Klick übernehmen und als PDF sowie Word-Datei exportieren.",
         highlights: [
-          "Live Typst-Mathematik (<code>COP = Q_heiz / W_el</code>) + gestochen scharfe SVG-Bildtafel",
-          "Direkt aufs A4-Blatt klicken &amp; selbst editieren — eigene Sätze bleiben geschützt",
-          "1-Klick <strong>Übernehmen &amp; PDF</strong>, bewusste Freigabe &amp; editierbare Word-Datei (<code>.docx</code>)"
+          "Sauber gesetzte Mathe-Formeln und ein gestochen scharfes Kreislauf-Schaubild",
+          "Direkt auf das Blatt klicken und selbst umschreiben — eigene Sätze bleiben geschützt",
+          "1-Klick-Übernahme von Vorschlägen, bewusste Freigabe &amp; editierbare Word-Datei"
         ]
       }
     },
     "v2-03": {
       src: "assets/videos/v2-03-en-philosophy-peer-review.mp4",
       poster: "assets/posters/v2-03.jpg",
-      tag: "Review Lock · 📌 Notes",
+      tag: "Review Mode · 📌 Notes",
       en: {
         title: "Strict Peer Review & Margin Notes",
-        meta: "EN · Philosophy 12/13 · 2:01 · 1080p",
-        desc: "Building a Grade 12/13 Political Philosophy seminar packet comparing Rawls and Nozick — then locking <strong>Review</strong> mode so the AI critiques argument sharpness and pacing via non-printing <code>📌</code> margin notes without altering a single word.",
+        meta: "EN · Philosophy · Class 12/13 · 2:01",
+        desc: "Building a Class 12/13 Political Philosophy seminar packet comparing Rawls and Nozick — then switching to locked <strong>Review</strong> mode so the AI critiques argument sharpness and pacing via non-printing 📌 margin notes without altering a single word.",
         highlights: [
-          "2-page seminar packet with comparison table, vector Plate &amp; grading rubric",
-          "Locking <strong>Review</strong> mode blocks all edits — agent attaches non-printing <code>📌</code> margin notes only",
-          "Read &amp; resolve notes right inside the paper overlay, then export <code>.PDF</code> &amp; <code>.DOCX</code>"
+          "Two-page seminar packet with comparison table, concept diagram &amp; grading rubric",
+          "Locked <strong>Review</strong> mode prevents edits — the AI leaves non-printing 📌 margin notes only",
+          "Read and resolve feedback right on the page, then export to PDF &amp; Word"
         ]
       },
       de: {
-        title: "Striktes Lektorat & Randnotizen (EN)",
-        meta: "EN · Philosophie 12/13 · 2:01 · 1080p",
-        desc: "Ein englischsprachiges Seminar-Paket zu Rawls vs. Nozick — anschließend sperrt der Modus <strong>Prüfen (Lektorat)</strong> alle Textänderungen: Die KI heftet ausschließlich nicht druckende <code>📌</code>-Randnotizen direkt an die betroffenen Blöcke.",
+        title: "Striktes Lektorat & Randnotizen",
+        meta: "EN · Philosophie · Klasse 12/13 · 2:01",
+        desc: "Ein englischsprachiges Seminar-Paket zu Rawls vs. Nozick — anschließend sperrt der Modus <strong>Prüfen (Lektorat)</strong> alle Textänderungen: Die KI heftet ausschließlich nicht druckende 📌-Randnotizen direkt an die betroffenen Abschnitte.",
         highlights: [
-          "Zweiseitiges Seminar-Paket mit Vergleichstabelle, Vektor-Bildtafel &amp; Bewertungsraster",
-          "Der Modus <strong>Prüfen</strong> sperrt Edits — die KI darf nur <code>📌</code>-Randnotizen anheften",
-          "Notizen direkt im Papier-Overlay lesen &amp; abhaken, danach Export als <code>.PDF</code> &amp; <code>.DOCX</code>"
+          "Zweiseitiges Seminar-Paket mit Vergleichstabelle, Schaubild &amp; Bewertungsraster",
+          "Der Modus <strong>Prüfen</strong> sperrt Änderungen — die KI hinterlässt nur 📌-Randnotizen",
+          "Hinweise direkt auf dem Blatt lesen &amp; abhaken, danach Export als PDF &amp; Word"
         ]
       }
     }
   };
 
   let currentLang = detectInitialLang();
-  let currentDemo = "v2-01";
+  let currentDemo = currentLang === "en" ? "v2-03" : "v2-01";
+  let userPickedDemo = false;
 
   const trailerVideo = document.getElementById("trailer-video");
   const trailerOverlay = document.getElementById("trailer-play-overlay");
@@ -298,7 +383,25 @@
       btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
     });
 
-    renderDemoText(currentDemo);
+    // Show an English-UI poster on the hero trailer in EN, German-UI poster in DE
+    if (trailerVideo.paused && trailerVideo.currentTime === 0) {
+      trailerVideo.setAttribute(
+        "poster",
+        lang === "en" ? "assets/posters/v2-03.jpg" : "assets/posters/trailer.jpg"
+      );
+    }
+
+    // Auto-select the matching language walkthrough unless the user already picked one
+    if (!userPickedDemo) {
+      const preferredDemo = lang === "en" ? "v2-03" : "v2-01";
+      if (currentDemo !== preferredDemo) {
+        selectDemo(preferredDemo);
+      } else {
+        renderDemoText(currentDemo);
+      }
+    } else {
+      renderDemoText(currentDemo);
+    }
 
     try {
       window.localStorage.setItem("ivory-lang", lang);
@@ -375,7 +478,10 @@
   });
 
   walkTabs.forEach((tab) => {
-    tab.addEventListener("click", () => selectDemo(tab.dataset.demo));
+    tab.addEventListener("click", () => {
+      userPickedDemo = true;
+      selectDemo(tab.dataset.demo);
+    });
   });
 
   langButtons.forEach((btn) => {
@@ -401,7 +507,10 @@
     }
   });
 
-  // Initialize
+  // Initialize language & demo, then fade in cleanly (zero FOUC / language flash)
   applyLanguage(currentLang);
   selectDemo(currentDemo);
+  window.requestAnimationFrame(() => {
+    document.documentElement.classList.remove("is-loading");
+  });
 })();
