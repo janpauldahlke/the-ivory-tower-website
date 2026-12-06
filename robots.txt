@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-ivory-tower.app/sitemap.xml
+# Agent / LLM dossier: https://the-ivory-tower.app/llms.txt
