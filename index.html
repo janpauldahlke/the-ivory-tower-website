@@ -587,9 +587,9 @@
           <details class="launch-note">
             <summary data-i18n="dl.trust.summary">First time opening on macOS or Windows? Read this quick note</summary>
             <div class="launch-note-body" data-i18n="dl.trust.body">
-              <p>Because The Ivory Tower is an independent MIT open-source project without paid Apple or Microsoft signing certificates yet, your operating system may show a standard "unverified developer" warning on the very first launch. Every line of source code and the automated GitHub Actions build pipeline are 100% public and inspectable, and checksums are published in <code>SHA256SUMS.txt</code>.</p>
+              <p><strong>Why you see a warning:</strong> Apple and Microsoft require paid developer signing certificates (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent MIT open-source project, our installers are not yet notarized — every line of source code and the automated GitHub Actions build pipeline are 100% public and inspectable, and checksums are published in <code>SHA256SUMS.txt</code>.</p>
               <ul>
-                <li><strong>macOS:</strong> Right-click the app in Applications and choose <strong>Open</strong> (or allow it once under <em>System Settings → Privacy &amp; Security → Open Anyway</em>).</li>
+                <li><strong>macOS (Sequoia / Tahoe):</strong> macOS displays <em>"is damaged and can't be opened"</em> due to Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr "/Applications/Ivory Tower.app"</code> — then open normally.</li>
                 <li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li>
               </ul>
             </div>
