@@ -25,4 +25,4 @@ python3 -m http.server 8080
 
 ## License
 
-MIT
+AGPL-3.0-or-later

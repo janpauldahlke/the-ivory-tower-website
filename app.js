@@ -9,12 +9,12 @@
       "nav.download": "Download",
       "nav.cta": "Download",
 
-      "hero.eyebrow": "OPEN-SOURCE CO-AUTHORING STUDIO · MIT · v0.2.7",
+      "hero.eyebrow": "OPEN-SOURCE CO-AUTHORING STUDIO · AGPL-3.0 · v0.2.8",
       "hero.title": "Co-authoring without surrendering authorship.",
       "hero.lead": "A paper-first writing, research, and diagram studio for teachers, academics, and serious writers. Edit directly on print-ready pages, keep every quote verified, and stay in full control of your words.",
       "hero.ctaDownload": "Download Desktop App",
       "hero.ctaTrailer": "Watch 45s Trailer",
-      "hero.trust1": "Free & MIT Open Source",
+      "hero.trust1": "Free & AGPL-3.0 Open Source",
       "hero.trust2": "macOS, Linux & Windows",
       "hero.trust3": "Your Own AI Model (Local or Cloud)",
       "hero.trust4": "Zero Tracking & No Student Data",
@@ -80,7 +80,7 @@
       "setup.s3.title": "Create a course & start writing",
       "setup.s3.body": "Create your first course folder, drop in any source texts or PDFs you want to work with, and start co-authoring directly on the page.",
 
-      "dl.index": "05 — DOWNLOAD · v0.2.7",
+      "dl.index": "05 — DOWNLOAD · v0.2.8",
       "dl.title": "Download The Ivory Tower.",
       "dl.lead": "Free, self-contained desktop apps hosted on GitHub Releases. Everything you need for layout and PDF export is already built in.",
       "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405 MB",
@@ -92,10 +92,10 @@
       "dl.win.sub": "Windows 10 & 11 · .exe · 345 MB",
       "dl.win.desc": "Standard Windows installer — double-click to install. Everything required for PDF and Word export is bundled inside.",
       "dl.win.cta": "Download for Windows",
-      "dl.meta.notes": "Release notes (v0.2.7)",
+      "dl.meta.notes": "Release notes (v0.2.8)",
       "dl.trust.summary": "First time opening on macOS or Windows? Read this quick note",
-      "dl.trust.body": "<p><strong>Why you see a warning:</strong> Apple and Microsoft require paid developer signing certificates (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent MIT open-source project, our installers are not yet notarized — every line of source code and the automated GitHub Actions build pipeline are 100% public and inspectable, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS displays <em>\"is damaged and can't be opened\"</em> due to Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code> — then open normally.</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
-      "dl.support.title": "Free & MIT Open Source",
+      "dl.trust.body": "<p><strong>Why you see a warning:</strong> Apple and Microsoft require paid developer signing certificates (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent AGPL-3.0 open-source project, our installers are not yet notarized — every line of source code and the automated GitHub Actions build pipeline are 100% public and inspectable, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS displays <em>\"is damaged and can't be opened\"</em> due to Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code> — then open normally.</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
+      "dl.support.title": "Free & AGPL-3.0 Open Source",
       "dl.support.sub": "If The Ivory Tower saves you time, you can support independent development with a coffee.",
       "dl.dev.title": "For Developers",
       "dl.dev.sub": "Install the TypeScript contracts or inspect the open-source monorepo.",
@@ -123,10 +123,10 @@
       "footer.tagline": "Co-authoring without surrendering authorship.",
       "footer.support": "Support (Ko-fi)",
       "footer.releases": "Releases",
-      "footer.license": "MIT License",
+      "footer.license": "AGPL-3.0 License",
       "footer.legal": "Impressum & Privacy",
       "footer.privacy": "Zero cookies · Zero tracking · Zero third-party requests",
-      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">MIT</a> · <a href=\"llms.txt\">llms.txt</a>"
+      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
     },
 
     de: {
@@ -138,12 +138,12 @@
       "nav.download": "Download",
       "nav.cta": "Download",
 
-      "hero.eyebrow": "OPEN-SOURCE-SCHREIBSTUDIO · MIT · v0.2.7",
+      "hero.eyebrow": "OPEN-SOURCE-SCHREIBSTUDIO · AGPL-3.0 · v0.2.8",
       "hero.title": "Gemeinsam schreiben, ohne die Autorschaft aus der Hand zu geben.",
       "hero.lead": "Ein papierbasiertes Schreib-, Recherche- und Grafikstudio für Lehrkräfte, Wissenschaft und seriöses Arbeiten. Direkt auf druckfertigen Seiten schreiben, Quellen verlässlich prüfen und jederzeit die volle Kontrolle über den eigenen Text behalten.",
       "hero.ctaDownload": "Desktop-App herunterladen",
       "hero.ctaTrailer": "45s-Trailer ansehen",
-      "hero.trust1": "Kostenlos & MIT Open Source",
+      "hero.trust1": "Kostenlos & AGPL-3.0 Open Source",
       "hero.trust2": "macOS, Linux & Windows",
       "hero.trust3": "Eigenes KI-Modell (lokal oder Cloud)",
       "hero.trust4": "Kein Tracking & keine Schülerdaten",
@@ -209,7 +209,7 @@
       "setup.s3.title": "Kurs anlegen & losschreiben",
       "setup.s3.body": "Legen Sie Ihren ersten Kursordner an, ziehen Sie gewünschte Quellentexte oder PDFs hinein und arbeiten Sie direkt auf dem fertigen A4-Bogen.",
 
-      "dl.index": "05 — DOWNLOAD · v0.2.7",
+      "dl.index": "05 — DOWNLOAD · v0.2.8",
       "dl.title": "The Ivory Tower herunterladen.",
       "dl.lead": "Kostenlose, eigenständige Desktop-Apps direkt über GitHub Releases. Alles für Satz, Schaubilder und PDF-Export ist bereits eingebaut.",
       "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405 MB",
@@ -221,10 +221,10 @@
       "dl.win.sub": "Windows 10 & 11 · .exe · 345 MB",
       "dl.win.desc": "Klassischer Windows-Installer — doppelklicken und installieren. Alles für PDF- und Word-Export ist bereits enthalten.",
       "dl.win.cta": "Für Windows laden",
-      "dl.meta.notes": "Release Notes (v0.2.7)",
+      "dl.meta.notes": "Release Notes (v0.2.8)",
       "dl.trust.summary": "Erster Start unter macOS oder Windows? Kurzer Hinweis",
-      "dl.trust.body": "<p><strong>Warum diese Meldung erscheint:</strong> Apple und Microsoft verlangen kostenpflichtige Entwickler-Zertifikate (ab 99 €/Jahr), um die Erststart-Sperre zu überspringen. Da The Ivory Tower ein kostenloses, unabhängiges MIT-Open-Source-Projekt ist, sind die Installer noch nicht notarisiert – der gesamte Quellcode sowie die automatische GitHub-Actions-Build-Pipeline sind zu 100 % öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS meldet wegen des Download-Quarantäne-Flags <em>„ist beschädigt und kann nicht geöffnet werden“</em> (die App ist <strong>nicht</strong> beschädigt). Ziehen Sie <strong>Ivory Tower</strong> in den Programme-Ordner, öffnen Sie das <em>Terminal</em> und führen Sie einmalig aus: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code> – danach normal starten.</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
-      "dl.support.title": "Kostenlos & MIT Open Source",
+      "dl.trust.body": "<p><strong>Warum diese Meldung erscheint:</strong> Apple und Microsoft verlangen kostenpflichtige Entwickler-Zertifikate (ab 99 €/Jahr), um die Erststart-Sperre zu überspringen. Da The Ivory Tower ein kostenloses, unabhängiges AGPL-3.0-Open-Source-Projekt ist, sind die Installer noch nicht notarisiert – der gesamte Quellcode sowie die automatische GitHub-Actions-Build-Pipeline sind zu 100 % öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS meldet wegen des Download-Quarantäne-Flags <em>„ist beschädigt und kann nicht geöffnet werden“</em> (die App ist <strong>nicht</strong> beschädigt). Ziehen Sie <strong>Ivory Tower</strong> in den Programme-Ordner, öffnen Sie das <em>Terminal</em> und führen Sie einmalig aus: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code> – danach normal starten.</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
+      "dl.support.title": "Kostenlos & AGPL-3.0 Open Source",
       "dl.support.sub": "Wenn The Ivory Tower Ihnen Zeit spart, können Sie die unabhängige Entwicklung gern mit einem Kaffee unterstützen.",
       "dl.dev.title": "Für Entwickler",
       "dl.dev.sub": "TypeScript-Verträge installieren oder das Open-Source-Monorepo ansehen.",
@@ -252,10 +252,10 @@
       "footer.tagline": "Gemeinsam schreiben, ohne die Autorschaft aus der Hand zu geben.",
       "footer.support": "Unterstützen (Ko-fi)",
       "footer.releases": "Releases",
-      "footer.license": "MIT-Lizenz",
+      "footer.license": "AGPL-3.0-Lizenz",
       "footer.legal": "Impressum & Datenschutz",
       "footer.privacy": "Keine Cookies · Kein Tracking · Keine Drittanbieter-Anfragen",
-      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">MIT</a> · <a href=\"llms.txt\">llms.txt</a>"
+      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
     }
   };
 
