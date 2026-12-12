@@ -26,7 +26,7 @@
       "video.fullscreenAria": "Watch video in fullscreen",
 
       "note.label": "A NOTE FROM THE AUTHOR",
-      "note.body": "<p>My partner of fifteen years is a teacher. Too many of her weekends disappeared into preparing lessons, worksheets, and source packets that had to be factually right and ready to print on Monday morning. Standard AI chats regenerate entire texts every time, introducing subtle drift, made-up numbers, and an endless copy-paste loop.</p><p>So I built a calm paper workbench instead: click directly on the A4 page, edit alongside the AI without it silently rewriting your sentences, keep every quote tied to its saved source, and export straight to PDF or Word. This isn't a startup — there is no subscription and no tracking. I built it so we'd get our weekends back.</p>",
+      "note.body": "<p>My partner of fifteen years is a teacher. Too many of her weekends disappeared into preparing lessons, worksheets, and source packets that had to be factually right and ready to print on Monday morning. Standard AI chats regenerate entire texts every time, introducing subtle drift, made-up numbers, and an endless copy-paste loop.</p><p>So I built a calm paper workbench instead: click directly on the A4 page, edit alongside the AI without it silently rewriting your sentences, keep every quote tied to its saved source, and export straight to PDF or Word.</p>",
       "note.sig": "Hagbard Celine",
 
       "walk.index": "01 · LIVE WALKTHROUGHS",
@@ -142,7 +142,7 @@
       "video.fullscreenAria": "Video im Vollbild ansehen",
 
       "note.label": "KURZE NOTIZ VOM AUTOR",
-      "note.body": "<p>Meine Partnerin ist seit vielen Jahren Lehrerin. Viel zu viele Wochenenden gingen dafür drauf, Arbeitsblätter, Stundenentwürfe und Quellenbögen vorzubereiten, die fachlich stimmen und am Montag druckfertig auf dem Tisch liegen müssen. Normale KI-Chats schreiben bei jeder kleinen Änderung den ganzen Text neu, bauen Fehler ein und kosten am Ende mehr Zeit beim Nachkorrigieren.</p><p>Deshalb habe ich eine ruhige Papier-Oberfläche gebaut: direkt aufs A4-Blatt klicken, gemeinsam überarbeiten ohne stilles Umschreiben, Zitate sauber an die Originalquelle binden und am Ende als PDF oder Word exportieren. Das ist kein Startup — kein Abo, kein Tracking. Ich habe es gebaut, damit wir unsere Wochenenden zurückbekommen.</p>",
+      "note.body": "<p>Meine Partnerin ist seit vielen Jahren Lehrerin. Viel zu viele Wochenenden gingen dafür drauf, Arbeitsblätter, Stundenentwürfe und Quellenbögen vorzubereiten, die fachlich stimmen und am Montag druckfertig auf dem Tisch liegen müssen. Normale KI-Chats schreiben bei jeder kleinen Änderung den ganzen Text neu, bauen Fehler ein und kosten am Ende mehr Zeit beim Nachkorrigieren.</p><p>Deshalb habe ich eine ruhige Papier-Oberfläche gebaut: direkt aufs A4-Blatt klicken, gemeinsam überarbeiten ohne stilles Umschreiben, Zitate sauber an die Originalquelle binden und am Ende als PDF oder Word exportieren.</p>",
       "note.sig": "Hagbard Celine",
 
       "walk.index": "01 · PRAXIS-DEMOS",
