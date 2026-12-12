@@ -1,263 +1,235 @@
 (() => {
   const I18N = {
     en: {
-      pageTitle: "The Ivory Tower | Co-authoring without surrendering authorship",
+      pageTitle: "The Ivory Tower | Like Google Docs, except the other cursor is your AI",
       skip: "Skip to content",
       "nav.walkthroughs": "Walkthroughs",
       "nav.principles": "How It Works",
-      "nav.setup": "Setup & Models",
+      "nav.setup": "First Steps",
       "nav.download": "Download",
       "nav.cta": "Download",
 
-      "hero.eyebrow": "OPEN-SOURCE DESKTOP APP · AGPL-3.0 · v0.2.9",
+      "hero.eyebrow": "Free · Open Source · Runs on your computer · v0.3.0",
       "hero.title": "Like Google Docs, except the other cursor is your AI.",
-      "hero.lead": "A local desktop app where you and your AI edit the same print-ready A4 document in parallel. Your paragraphs stay locked (AI edits show up as suggestions you click to accept), every quote is checked word-for-word against your own PDFs and web sources, and you export straight to PDF or Word.",
+      "hero.lead": "Write and edit directly on a fixed, print-ready A4 page alongside your AI. Your own paragraphs stay locked (AI edits appear as suggestions you click to accept), every quote is checked word-for-word against your own PDFs and web sources, and you export to PDF or Word in one click.",
       "hero.ctaDownload": "Download Desktop App",
-      "hero.ctaTrailer": "Watch 45s Trailer",
-      "hero.trust1": "Free & AGPL-3.0 Open Source",
-      "hero.trust2": "macOS, Linux & Windows",
-      "hero.trust3": "Your Own AI Model (Local or Cloud)",
-      "hero.trust4": "Zero Tracking & No Student Data",
+      "hero.ctaTrailer": "Watch 45s Overview",
+      "hero.trust1": "Your paragraphs stay locked",
+      "hero.trust2": "Word-for-word verified quotes",
+      "hero.trust3": "1-click PDF & Word export",
+      "hero.trust4": "macOS, Linux & Windows",
 
-      "trailer.barTitle": "Studio Overview Trailer",
-      "trailer.barRight": "Paper · Sources · Diagrams · Peer Review",
-      "trailer.playOverlay": "Play 45s Trailer",
+      "trailer.barTitle": "Studio Overview",
+      "trailer.barRight": "A4 Page · Sources · Graphics · Review",
+      "trailer.playOverlay": "Play 45s Overview",
+      "video.fullscreen": "Fullscreen",
+      "video.fullscreenAria": "Watch video in fullscreen",
+
+      "note.label": "A NOTE FROM THE AUTHOR",
+      "note.body": "<p>My partner of fifteen years is a teacher. Too many of her weekends disappeared into preparing lessons, worksheets, and source packets that had to be factually right and ready to print on Monday morning. Standard AI chats regenerate entire texts every time, introducing subtle drift, made-up numbers, and an endless copy-paste loop.</p><p>So I built a calm paper workbench instead: click directly on the A4 page, edit alongside the AI without it silently rewriting your sentences, keep every quote tied to its saved source, and export straight to PDF or Word. This isn't a startup — there is no subscription and no tracking. I built it so we'd get our weekends back.</p>",
+      "note.sig": "Hagbard Celine",
 
       "walk.index": "01 · LIVE WALKTHROUGHS",
       "walk.title": "Three real sessions, right on the page.",
-      "walk.lead": "Every video below was recorded directly in the desktop app at 1080p. They show live A4 typesetting, verified quotes, vector diagrams, and locked review mode.",
+      "walk.lead": "Every video below was recorded directly in the desktop app at 1080p. They show live A4 pages, word-for-word quotes from your library, crisp print graphics, and locked Review mode.",
       "walk.playOverlay": "Play Walkthrough",
       "walk.t1.badge": "DE · Civics · Class 10",
       "walk.t1.title": "Verified Research & Word-for-Word Quotes",
       "walk.t1.sub": "Official sources → Local library → 3-page PDF",
       "walk.t2.badge": "DE · Physics · Class 10",
-      "walk.t2.title": "Edit on Paper · Formulas, Diagrams & Word",
-      "walk.t2.sub": "Math, cycle diagram, 1-click accept & Word export",
+      "walk.t2.title": "Edit on Paper · Formulas, Graphics & Word",
+      "walk.t2.sub": "Math, cycle graphic, 1-click accept & Word export",
       "walk.t3.badge": "EN · Philosophy · Class 12/13",
-      "walk.t3.title": "Strict Peer Review & Margin Notes",
+      "walk.t3.title": "Locked Review Mode & Margin Notes",
       "walk.t3.sub": "Rawls vs. Nozick, locked Review mode & 📌 Notes",
 
-      "prin.index": "02 · HOW IT PROTECTS YOUR WORK",
-      "prin.title": "Separate steps instead of endless chat threads.",
-      "prin.lead": "Regular AI chats regenerate whole documents from scratch on every prompt. The Ivory Tower splits drafting, source verification, diagrams, and final sign-off into separate steps that stay under your control.",
-      "prin.c1.label": "On the Page",
-      "prin.c1.title": "Edit directly on the page, with fixed layout",
-      "prin.c1.body": "Click any paragraph, table, or formula directly on the A4 sheet to edit it yourself. The AI never touches raw layout rules (it outputs structured blocks rendered through one fixed Typst template), and your own edits stay locked: AI suggestions appear next to the block and only apply when you click <strong>Accept</strong>. Export anytime to <strong>PDF</strong> or <strong>Word</strong>.",
-      "prin.c2.label": "Sources & Quotes",
-      "prin.c2.title": "Verified sources and verbatim quotes",
-      "prin.c2.body": "Search the web or drop your own PDFs, Word files, notes, and images into your local library. Primary quotes are pulled verbatim from the saved original and hash-checked automatically, catching silent paraphrasing or invented numbers before you print.",
-      "prin.c3.label": "Diagrams & Review",
-      "prin.c3.title": "Clean SVG diagrams and locked review mode",
-      "prin.c3.body": "Generate sharp timelines, charts, process flows, and worksheet exercises with crisp vector text (no garbled AI-generated image text). Switch to <strong>Review</strong> mode when you only want critique: the AI attaches non-printing <span class=\"pin-tag\">📌 Note</span> margin comments to your sheet without altering a single word.",
-      "prin.c4.label": "Privacy & Trust",
-      "prin.c4.title": "EU AI Act labeling and local-first storage",
-      "prin.c4.body": "Your courses and files stay on your own computer, and no student data is ever needed. AI-assisted sheets carry an <strong>AI Draft</strong> footer until you personally review and sign them off (aligned with <strong>EU AI Act</strong> transparency rules). For private projects, you can switch the footer off anytime.",
-
-      "note.label": "A NOTE FROM THE AUTHOR",
-      "note.body": "<p>My partner of fifteen years is a teacher. Too many of her weekends disappeared into preparing lessons, worksheets, and source packets that had to be factually right and ready to print on Monday morning. Standard AI chats regenerate entire texts every time, introducing subtle drift, made-up numbers, and an endless copy-paste loop.</p><p>So I built a paper workbench instead: click directly on the page, edit alongside the AI without it silently rewriting your sentences, keep every quote tied to its saved source, and export straight to PDF or Word. She didn't ask for a software project. I built it so we'd get our weekends back.</p>",
-      "note.sig": "Jan Paul Dahlke",
-      "note.support": "☕ Buy me a coffee on Ko-fi ↗",
+      "prin.index": "02 · HOW IT WORKS",
+      "prin.title": "Your sheet, your wording, your sources.",
+      "prin.lead": "Regular AI chats rewrite your whole text from scratch on every prompt. The Ivory Tower keeps drafting, source checks, print graphics, and final sign-off calmly separated right on the page.",
+      "prin.c1.label": "On the Sheet",
+      "prin.c1.title": "Write directly on the A4 sheet",
+      "prin.c1.body": "Click any paragraph, table, or formula directly on the A4 page to edit it yourself — the print layout stays rock-solid from first draft to final handout. Your own edits stay locked: AI changes appear as reviewable suggestions you accept with one click, and you can export anytime to print-ready <strong>PDF</strong> or editable <strong>Word</strong>.",
+      "prin.c2.label": "Your Library",
+      "prin.c2.title": "Your own library, verified quotes",
+      "prin.c2.body": "Drop PDFs, Word or LibreOffice files, notes, images, or web research into your local library. Insert verified quotes and images right onto the page — checked word-for-word against your saved original, with zero silent paraphrasing.",
+      "prin.c3.label": "Graphics & Review",
+      "prin.c3.title": "Crisp print graphics & locked Review mode",
+      "prin.c3.body": "Generate readable timelines, charts, process flows, and worksheet exercises that print sharply at any size — never garbled AI-image text. Switch to <strong>Review</strong> mode when you only want feedback: your text is locked, and the AI can only attach non-printing <span class=\"pin-tag\">📌 Note</span> margin comments.",
+      "prin.c4.label": "Calm & Self-Contained",
+      "prin.c4.title": "Local-first, remembers your style",
+      "prin.c4.body": "Everything stays on your computer with zero tracking and no student data required. Optionally let the app remember your course and formatting preferences across sessions — stored strictly on your machine and toggleable anytime. Includes quiet in-app update checks, an opt-in <strong>Report Issue</strong> helper (email to <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>, copy report, or GitHub — nothing is ever sent automatically), and optional AI-Draft / Reviewed footers.",
 
       "cases.index": "03 · USE CASES",
       "cases.title": "Built for lesson prep, useful on any desk.",
       "cases.lead": "Anywhere you need real sources, consistent page layout, and your own wording intact, the same workflow applies.",
       "cases.c1.title": "Teachers & Lesson Prep",
-      "cases.c1.body": "Worksheets, verified primary-source packets, diagrams, and grading rubrics, laid out cleanly on A4 for Monday morning.",
+      "cases.c1.body": "Worksheets, verified primary-source packets, crisp graphics, and grading rubrics, laid out cleanly on A4 for Monday morning.",
       "cases.c2.title": "Students & Academic Writing",
       "cases.c2.body": "Seminar handouts, literature reviews, and term papers grounded in your own PDFs, with verbatim quotes and margin critique.",
       "cases.c3.title": "Tabletop RPGs & Worldbuilding",
-      "cases.c3.body": "Campaign dossiers, faction timelines, and printable player handouts, kept consistent across months of sessions in your local archive.",
+      "cases.c3.body": "Campaign dossiers, faction timelines, and printable player handouts, kept consistent across months of sessions in your local library.",
       "cases.c4.title": "Reports & Long-Form Writing",
       "cases.c4.body": "Research briefs, essays, and structured concepts where you co-edit directly on the page and export straight to PDF or Word.",
 
-      "setup.index": "04 · GETTING STARTED",
-      "setup.title": "Connect your own AI model in one minute.",
-      "setup.lead": "There is no Ivory Tower subscription or cloud account. You pick the model: a cloud provider with your own API key, a school or university endpoint, or a local model running on your own machine.",
-      "setup.s1.title": "Install & open the app",
-      "setup.s1.body": "Download the installer for macOS, Linux, or Windows below and open The Ivory Tower. No terminal or extra tools required.",
-      "setup.s2.title": "Add your API key in Settings → Models",
-      "setup.s2.body": "Click the gear icon (<strong>Settings → Models</strong>) and paste an API key from OpenRouter, OpenAI, Anthropic, or your institution, or point it to a local server like Ollama or llama.cpp.",
-      "setup.s3.title": "Create a course & start writing",
-      "setup.s3.body": "Create your first course folder, drop in any source texts or PDFs you want to work with, and start editing directly on the page.",
+      "setup.index": "04 · FIRST STEPS",
+      "setup.title": "Works with the AI you already use.",
+      "setup.lead": "There is no Ivory Tower subscription or account to create. Open the app and connect whichever AI setup fits your desk:",
+      "setup.s1.title": "Your existing cloud AI",
+      "setup.s1.body": "Connect an API key from <strong>OpenAI</strong>, <strong>Anthropic</strong>, or <strong>OpenRouter</strong> — you only pay your chosen provider for the pages you actually draft.",
+      "setup.s2.title": "School, university, or workplace gateway",
+      "setup.s2.body": "Point the app to your school, university, or company AI gateway if your institution already provides one.",
+      "setup.s3.title": "Free local model on your computer",
+      "setup.s3.body": "Run a local model directly on your own computer with <strong>Ollama</strong> or <strong>llama.cpp</strong> — completely offline, with zero ongoing costs.",
+      "setup.faq.summary": "Have ChatGPT Plus or Claude Pro, but no API key? Those are separate — here's the 2-minute setup",
+      "setup.faq.body": "<p><strong>Why your web subscription won't work directly:</strong> A ChatGPT Plus or Claude Pro plan only covers the browser chat — desktop apps connect through a separate pay-as-you-go API key. There is no second monthly subscription; a typical worksheet costs only a few cents.</p><ol><li>Create a free account at <a href=\"https://openrouter.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai</a> (one key gives you access to Claude, GPT, Gemini, and open models) and add a small top-up, e.g. €5.</li><li>Open <strong>Keys → Create Key</strong> and copy the key (starts with <code>sk-or-</code>).</li><li>In The Ivory Tower, open <strong>Settings → Models</strong>, paste your key, pick a model, and you're ready to write.</li></ol>",
 
-      "dl.index": "05 · DOWNLOAD · v0.2.9",
+      "dl.index": "05 · DOWNLOAD · v0.3.0",
       "dl.title": "Download The Ivory Tower.",
-      "dl.lead": "Free, self-contained desktop apps hosted on GitHub Releases. Typst typesetting, PDF export, and Word export are bundled inside.",
+      "dl.lead": "Free, self-contained desktop apps hosted on GitHub Releases. Everything needed for print-ready PDF and editable Word export is bundled inside.",
       "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg",
       "dl.mac.desc": "Ready-to-open Mac app. Open the disk image, drag The Ivory Tower into Applications, and start writing.",
       "dl.mac.cta": "Download for macOS",
       "dl.linux.sub": "Ubuntu/Debian .deb · Portable .AppImage",
-      "dl.linux.desc": "Native .deb package for Ubuntu/Debian (with AppArmor profile) or a static-FUSE3 AppImage that runs on Ubuntu 24.04+ without libfuse2.",
+      "dl.linux.desc": "Native .deb installer for Ubuntu/Debian or a portable .AppImage that runs out of the box on Ubuntu 24.04+ and modern distributions.",
       "dl.linux.deb": ".deb (Ubuntu)",
       "dl.linux.appimage": ".AppImage",
       "dl.win.sub": "Windows 10 & 11 · .exe",
       "dl.win.desc": "Standard Windows installer. Double-click to install; everything needed for PDF and Word export is bundled inside.",
       "dl.win.cta": "Download for Windows",
-      "dl.meta.notes": "Release notes (v0.2.9)",
+      "dl.meta.notes": "Release notes (v0.3.0)",
+      "dl.meta.support": "Need help? support@the-ivory-tower.app",
       "dl.trust.summary": "First time opening on macOS or Windows? Read this quick note",
-      "dl.trust.body": "<p><strong>Why you see a warning:</strong> Apple and Microsoft require paid developer signing certificates (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent AGPL-3.0 open-source project, our installers are not notarized yet. Every line of source code and the automated GitHub Actions build pipeline are public, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS displays <em>\"is damaged and can't be opened\"</em> due to Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Afterwards it opens normally.</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
-      "dl.support.title": "Free & AGPL-3.0 Open Source",
-      "dl.support.sub": "If The Ivory Tower saves you time, you can support independent development with a coffee.",
-      "dl.dev.title": "For Developers",
-      "dl.dev.sub": "Install the TypeScript contracts or inspect the open-source monorepo.",
-      "dl.dev.copy": "Copy",
-      "dl.dev.copied": "Copied",
-      "dl.dev.github": "Source on GitHub",
+      "dl.trust.body": "<p><strong>Why you see a warning:</strong> Apple and Microsoft charge paid developer signing fees (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent open-source app, our installers are not notarized yet. Every line of source code and the automated GitHub Actions build are public, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS may show <em>\"is damaged and can't be opened\"</em> because of Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Afterwards it opens normally.</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
+      "dl.trust.clipNote": "Short step-by-step clip for macOS &amp; Windows coming shortly. Stuck on first launch? Email <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>.",
 
-      "arch.index": "06 · UNDER THE HOOD",
-      "arch.title": "Ten composable modules. Open architecture.",
-      "arch.lead": "For developers and IT teams: The Ivory Tower extends DeepSeek Harness (<code>dsh</code>) strictly through public plugin seams, keeping KV-cache hit rates above 91% and every course stored in plain local folders.",
-      "arch.link": "Read the full architecture & TypeScript contracts on GitHub",
-      "arch.contrib.title": "Want to contribute?",
-      "arch.contrib.body": "Start with the <a href=\"https://github.com/janpauldahlke/the-ivory-tower#studio-laws\" target=\"_blank\" rel=\"noopener noreferrer\">Studio Laws &amp; Quickstart</a> in <code>README.md</code>, explore the 10 packages under <code>packages/</code>, and run <code>pnpm run ci</code> to verify all tests and bundle conformance before opening a PR or issue.",
-      "arch.r1.k": "Shell & Desktop",
-      "arch.r1.v": "Self-contained Electron desktop app + Paper & Ink workspace organized by Courses (<code>~/IvoryTower/Courses/</code>).",
-      "arch.r2.k": "Control & Memory",
-      "arch.r2.v": "<code>Plan · Build · Review</code> posture guard (<code>dsh-regisseur</code>) + EN/DE language-preserving session compaction.",
-      "arch.r3.k": "Page & Plates",
-      "arch.r3.v": "Local Typst A4/Letter proofing (<code>origin: 'human'</code> proposal lock), <code>.PDF</code> &amp; <code>.DOCX</code> export, and deterministic SVG plates.",
-      "arch.r4.k": "Knowledge & Archive",
-      "arch.r4.v": "SSRF-guarded Web Missions + local SQLite FTS5 &amp; SHA-256 vault (<code>dsh-fundus</code>) with <code>passageId</code> quote hydration.",
-      "arch.r5.k": "Editorial Journal",
-      "arch.r5.v": "Zero-prompt-token SHA-256 hash-chained journal (<code>dsh-morgue</code> / <code>ledger.jsonl</code>) + <code>eu-ai-draft</code> → <code>eu-ai-reviewed</code> sign-off.",
+      "devCard.title": "Developers & IT teams",
+      "devCard.body": "Explore the 11-module zero-fork architecture, TypeScript contracts & source code.",
+      "devCard.arch": "Architecture",
+      "devCard.github": "GitHub",
 
       "footer.tagline": "Co-authoring without surrendering authorship.",
-      "footer.support": "Support (Ko-fi)",
+      "footer.arch": "Architecture",
       "footer.releases": "Releases",
-      "footer.license": "AGPL-3.0 License",
+      "footer.contact": "Support",
       "footer.legal": "Impressum & Privacy",
-      "footer.privacy": "Zero cookies · Zero tracking · Zero third-party requests",
-      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
+      "footer.privacy": "Zero cookies · Zero tracking · Runs locally on your computer",
+      "footer.builtOn": "By <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Hagbard Celine</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
     },
 
     de: {
-      pageTitle: "The Ivory Tower | Gemeinsam schreiben, ohne den Text aus der Hand zu geben",
+      pageTitle: "The Ivory Tower | Wie Google Docs, nur dass der andere Cursor Ihre KI ist",
       skip: "Zum Inhalt springen",
       "nav.walkthroughs": "Demos",
       "nav.principles": "Wie es funktioniert",
-      "nav.setup": "Einrichtung",
+      "nav.setup": "Erste Schritte",
       "nav.download": "Download",
       "nav.cta": "Download",
 
-      "hero.eyebrow": "OPEN-SOURCE-DESKTOP-APP · AGPL-3.0 · v0.2.9",
+      "hero.eyebrow": "Kostenlos · Open Source · Läuft auf Ihrem Rechner · v0.3.0",
       "hero.title": "Wie Google Docs, nur dass der andere Cursor Ihre KI ist.",
-      "hero.lead": "Eine lokale Desktop-App, in der Sie und Ihre KI parallel am selben druckfertigen A4-Dokument arbeiten. Eigene Absätze bleiben geschützt (Änderungen der KI erscheinen als Vorschläge zum Übernehmen), Zitate werden wortgetreu mit Ihren PDFs und Webquellen abgeglichen, und am Ende exportieren Sie direkt als PDF oder Word.",
+      "hero.lead": "Schreiben und überarbeiten Sie gemeinsam mit Ihrer KI direkt auf einem festen, druckfertigen A4-Blatt. Eigene Absätze bleiben geschützt (KI-Änderungen erscheinen als Vorschläge zum Anklicken), jedes Zitat wird wortgetreu mit Ihren eigenen PDFs und Webquellen abgeglichen, und mit einem Klick exportieren Sie als PDF oder Word.",
       "hero.ctaDownload": "Desktop-App herunterladen",
-      "hero.ctaTrailer": "45s-Trailer ansehen",
-      "hero.trust1": "Kostenlos & AGPL-3.0 Open Source",
-      "hero.trust2": "macOS, Linux & Windows",
-      "hero.trust3": "Eigenes KI-Modell (lokal oder Cloud)",
-      "hero.trust4": "Kein Tracking & keine Schülerdaten",
+      "hero.ctaTrailer": "45s-Überblick ansehen",
+      "hero.trust1": "Eigene Absätze bleiben geschützt",
+      "hero.trust2": "Wortgetreu geprüfte Zitate",
+      "hero.trust3": "1-Klick-Export als PDF & Word",
+      "hero.trust4": "macOS, Linux & Windows",
 
       "trailer.barTitle": "Kurzer Überblick",
-      "trailer.barRight": "Papier · Quellen · Schaubilder · Lektorat",
-      "trailer.playOverlay": "45s-Trailer abspielen",
+      "trailer.barRight": "A4-Blatt · Quellen · Grafiken · Prüfen",
+      "trailer.playOverlay": "45s-Überblick abspielen",
+      "video.fullscreen": "Vollbild",
+      "video.fullscreenAria": "Video im Vollbild ansehen",
+
+      "note.label": "KURZE NOTIZ VOM AUTOR",
+      "note.body": "<p>Meine Partnerin ist seit vielen Jahren Lehrerin. Viel zu viele Wochenenden gingen dafür drauf, Arbeitsblätter, Stundenentwürfe und Quellenbögen vorzubereiten, die fachlich stimmen und am Montag druckfertig auf dem Tisch liegen müssen. Normale KI-Chats schreiben bei jeder kleinen Änderung den ganzen Text neu, bauen Fehler ein und kosten am Ende mehr Zeit beim Nachkorrigieren.</p><p>Deshalb habe ich eine ruhige Papier-Oberfläche gebaut: direkt aufs A4-Blatt klicken, gemeinsam überarbeiten ohne stilles Umschreiben, Zitate sauber an die Originalquelle binden und am Ende als PDF oder Word exportieren. Das ist kein Startup — kein Abo, kein Tracking. Ich habe es gebaut, damit wir unsere Wochenenden zurückbekommen.</p>",
+      "note.sig": "Hagbard Celine",
 
       "walk.index": "01 · PRAXIS-DEMOS",
       "walk.title": "Drei echte Sitzungen, direkt auf dem A4-Bogen.",
-      "walk.lead": "Alle Videos wurden direkt in der Desktop-App in 1080p aufgenommen. Zu sehen sind Live-A4-Satz, geprüfte Zitate, Vektor-Schaubilder und der gesperrte Prüfmodus.",
+      "walk.lead": "Alle Videos wurden direkt in der Desktop-App in 1080p aufgenommen. Zu sehen sind feste A4-Seiten, wortgetreue Zitate aus der eigenen Bibliothek, klare Druckgrafiken und der gesperrte Prüfmodus.",
       "walk.playOverlay": "Demo abspielen",
       "walk.t1.badge": "DE · Politik · Klasse 10",
       "walk.t1.title": "Geprüfte Recherche & wortgetreue Zitate",
       "walk.t1.sub": "Amtliche Quellen → Lokale Bibliothek → 3-Seiten-PDF",
       "walk.t2.badge": "DE · Physik · Klasse 10",
-      "walk.t2.title": "Direkt auf dem Blatt · Formeln, Schaubild & Word",
+      "walk.t2.title": "Direkt auf dem Blatt · Formeln, Grafik & Word",
       "walk.t2.sub": "Formeln, Kreislauf-Grafik, 1-Klick-Übernahme & Word",
       "walk.t3.badge": "EN · Philosophie · Klasse 12/13",
-      "walk.t3.title": "Lektorat & Randnotizen",
-      "walk.t3.sub": "Rawls vs. Nozick, geschützter Prüfmodus & 📌 Notizen",
+      "walk.t3.title": "Geschützter Prüfmodus & Randnotizen",
+      "walk.t3.sub": "Rawls vs. Nozick, gesperrter Prüfmodus & 📌 Notizen",
 
-      "prin.index": "02 · SO BLEIBT DER TEXT IHRER",
-      "prin.title": "Klare Arbeitsschritte statt endloser Chat-Verläufe.",
-      "prin.lead": "Normale KI-Chats schreiben bei jeder Änderung das ganze Dokument neu. The Ivory Tower trennt Entwurf, Quellenprüfung, Schaubilder und Freigabe sauber voneinander.",
+      "prin.index": "02 · WIE ES FUNKTIONIERT",
+      "prin.title": "Ihr Blatt, Ihre Formulierung, Ihre Quellen.",
+      "prin.lead": "Normale KI-Chats schreiben bei jeder Eingabe den ganzen Text neu. The Ivory Tower hält Entwurf, Quellenabgleich, Druckgrafiken und Freigabe ruhig und übersichtlich direkt auf der Seite auseinander.",
       "prin.c1.label": "Auf dem Bogen",
-      "prin.c1.title": "Direkt auf der Seite schreiben, mit festem Layout",
-      "prin.c1.body": "Klicken Sie einfach direkt auf einen Absatz, eine Tabelle oder eine Formel auf dem A4-Blatt. Das Layout bleibt jedes Mal gleich (die KI schreibt keinen Satzcode, sondern nur strukturierte Blöcke). Eigene Änderungen sind geschützt: Vorschläge der KI landen daneben und werden erst mit <strong>Übernehmen</strong> aktiv. Export jederzeit als <strong>PDF</strong> oder <strong>Word</strong>.",
-      "prin.c2.label": "Quellen & Zitate",
-      "prin.c2.title": "Geprüfte Quellen und wortgetreue Zitate",
-      "prin.c2.body": "Recherchieren Sie im Web oder legen Sie eigene PDFs, Word-Dateien, Notizen und Bilder im lokalen Archiv ab. Zitate werden direkt aus dem gespeicherten Original übernommen und automatisch geprüft. So fallen stilles Umformulieren und erfundene Zahlen vor dem Druck auf.",
-      "prin.c3.label": "Grafiken & Lektorat",
-      "prin.c3.title": "Saubere SVG-Schaubilder und geschützter Prüfmodus",
-      "prin.c3.body": "Erstellen Sie Zeitstrahlen, Diagramme, Abläufe und Zuordnungsaufgaben mit sauber lesbarer Vektor-Schrift statt verwaschener KI-Bilder. Im Modus <strong>Prüfen (Lektorat)</strong> darf die KI nichts ändern, sondern heftet nur nicht druckende <span class=\"pin-tag\">📌 Notizen</span> direkt an die jeweiligen Abschnitte.",
-      "prin.c4.label": "Datenschutz & Transparenz",
-      "prin.c4.title": "EU-AI-Act-Hinweis und lokale Speicherung",
-      "prin.c4.body": "Kurse und Dateien bleiben auf Ihrem eigenen Rechner; Schülerdaten werden nie abgefragt. KI-gestützte Bögen tragen zunächst den Hinweis <strong>KI-Entwurf</strong>, bis Sie sie selbst prüfen und freigeben (passend zum <strong>EU AI Act</strong>). Für private Projekte lässt sich die Fußzeile einfach abschalten.",
-
-      "note.label": "KURZE NOTIZ VOM AUTOR",
-      "note.body": "<p>Meine Partnerin ist seit vielen Jahren Lehrerin. Viel zu viele Wochenenden gingen dafür drauf, Arbeitsblätter, Stundenentwürfe und Quellenbögen vorzubereiten, die fachlich stimmen und am Montag druckfertig auf dem Tisch liegen müssen. Normale KI-Chats schreiben bei jeder kleinen Änderung den ganzen Text neu, bauen Fehler ein und kosten am Ende mehr Zeit beim Nachkorrigieren.</p><p>Deshalb habe ich eine Papier-Oberfläche gebaut: direkt aufs Blatt klicken, gemeinsam überarbeiten ohne stilles Umschreiben, Zitate sauber an die Originalquelle binden und am Ende als PDF oder Word exportieren. Sie hat kein Softwareprojekt bestellt. Ich habe es gebaut, damit wir unsere Wochenenden zurückbekommen.</p>",
-      "note.sig": "Jan Paul Dahlke",
-      "note.support": "☕ Kaffee auf Ko-fi spendieren ↗",
+      "prin.c1.title": "Direkt auf dem A4-Bogen schreiben",
+      "prin.c1.body": "Klicken Sie einfach direkt auf einen Absatz, eine Tabelle oder eine Formel auf dem A4-Blatt — das Drucklayout bleibt vom ersten Entwurf bis zum Ausdruck stabil. Eigene Absätze bleiben geschützt: KI-Vorschläge übernehmen Sie mit einem Klick, und Sie exportieren jederzeit als druckfertiges <strong>PDF</strong> oder bearbeitbare <strong>Word-Datei</strong>.",
+      "prin.c2.label": "Ihre Bibliothek",
+      "prin.c2.title": "Eigene Bibliothek, geprüfte Zitate",
+      "prin.c2.body": "Ziehen Sie eigene PDFs, Word- oder LibreOffice-Dateien, Notizen, Bilder oder Web-Recherchen in Ihre lokale Bibliothek. Fügen Sie geprüfte Zitate und Bilder direkt aufs Blatt ein — wortgetreu abgeglichen mit dem gespeicherten Original, ohne stilles Umformulieren.",
+      "prin.c3.label": "Grafiken & Prüfen",
+      "prin.c3.title": "Klare Druckgrafiken & geschützter Prüfmodus",
+      "prin.c3.body": "Erstellen Sie gut lesbare Zeitstrahlen, Diagramme, Abläufe und Zuordnungsaufgaben, die in jeder Größe scharf drucken — ohne verwaschenen KI-Bildtext. Im Modus <strong>Prüfen</strong> bleibt Ihr Text komplett gesperrt: Die KI darf nur nicht druckende <span class=\"pin-tag\">📌 Notizen</span> an den Rand heften.",
+      "prin.c4.label": "Ruhig & eigenständig",
+      "prin.c4.title": "Lokal gespeichert, merkt sich Ihren Stil",
+      "prin.c4.body": "Alles bleibt auf Ihrem Rechner — ohne Tracking und ohne Schülerdaten. Auf Wunsch merkt sich die App Ihre Kurs- und Formatierungsvorlieben über Sitzungen hinweg — strikt auf Ihrem Computer gespeichert und jederzeit abschaltbar. Mit ruhiger Update-Prüfung, freiwilliger <strong>Problem melden</strong>-Hilfe (E-Mail an <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>, Bericht kopieren oder GitHub — nichts wird automatisch gesendet) sowie abschaltbarer KI-Entwurf-/Freigabe-Fußzeile.",
 
       "cases.index": "03 · EINSATZBEREICHE",
       "cases.title": "Für Unterrichtsvorbereitung gebaut, für andere Texte genauso brauchbar.",
       "cases.lead": "Überall dort, wo verlässliche Quellen, ruhiges A4-Layout und die eigene Formulierung zählen.",
       "cases.c1.title": "Lehrkräfte & Unterricht",
-      "cases.c1.body": "Arbeitsblätter, geprüfte Quellenbögen, Schaubilder und Erwartungshorizonte im fertigen A4-Format für Montagmorgen.",
+      "cases.c1.body": "Arbeitsblätter, geprüfte Quellenbögen, klare Schaubilder und Erwartungshorizonte im fertigen A4-Format für Montagmorgen.",
       "cases.c2.title": "Studium & Wissenschaft",
       "cases.c2.body": "Seminar-Handouts, Literaturüberblicke und Hausarbeiten auf Basis eigener PDFs, mit wortgetreuen Zitaten und Randnotizen.",
       "cases.c3.title": "Pen-&-Paper-RPGs & Kampagnen",
-      "cases.c3.body": "Kampagnen-Dossiers, Zeitstrahlen und druckbare Handouts für Spieler, sauber gesammelt im lokalen Archiv.",
+      "cases.c3.body": "Kampagnen-Dossiers, Zeitstrahlen und druckbare Handouts für Spieler, sauber gesammelt in der lokalen Bibliothek.",
       "cases.c4.title": "Berichte, Konzepte & Sachbuch",
       "cases.c4.body": "Analysen, Essays und strukturierte Konzepte, die Sie direkt auf dem Blatt überarbeiten und als PDF oder Word ausgeben.",
 
       "setup.index": "04 · ERSTE SCHRITTE",
-      "setup.title": "In einer Minute mit Ihrem KI-Modell verbinden.",
-      "setup.lead": "Es gibt kein Ivory-Tower-Abo und kein Benutzerkonto. Sie wählen selbst: eigener API-Schlüssel bei einem Cloud-Anbieter, ein Schul- oder Hochschulzugang oder ein lokales Modell auf Ihrem Rechner.",
-      "setup.s1.title": "App installieren & öffnen",
-      "setup.s1.body": "Laden Sie unten das Paket für macOS, Linux oder Windows herunter und starten Sie The Ivory Tower. Terminal oder Zusatztools sind nicht nötig.",
-      "setup.s2.title": "API-Schlüssel unter Einstellungen → Modelle eintragen",
-      "setup.s2.body": "Öffnen Sie das Zahnrad-Symbol (<strong>Einstellungen → Modelle</strong>) und tragen Sie Ihren Schlüssel von OpenRouter, OpenAI, Anthropic oder Ihrer Einrichtung ein, oder verbinden Sie ein lokales Modell (z. B. Ollama oder llama.cpp).",
-      "setup.s3.title": "Kurs anlegen & losschreiben",
-      "setup.s3.body": "Legen Sie Ihren ersten Kursordner an, ziehen Sie Quellentexte oder PDFs hinein und arbeiten Sie direkt auf dem A4-Bogen.",
+      "setup.title": "Funktioniert mit dem KI-Modell, das Sie schon nutzen.",
+      "setup.lead": "Kein Ivory-Tower-Abo, kein neues Benutzerkonto. App öffnen und den KI-Zugang verbinden, der zu Ihrem Arbeitsplatz passt:",
+      "setup.s1.title": "Ihr bestehendes Cloud-KI-Konto",
+      "setup.s1.body": "Verbinden Sie einen API-Schlüssel von <strong>OpenAI</strong>, <strong>Anthropic</strong> oder <strong>OpenRouter</strong> — Sie zahlen bei Ihrem Anbieter nur das, was Sie wirklich nutzen.",
+      "setup.s2.title": "Schul-, Hochschul- oder Firmenzugang",
+      "setup.s2.body": "Nutzen Sie den vorhandenen KI-Zugang Ihrer Schule, Hochschule oder Organisation, falls bereits einer bereitgestellt wird.",
+      "setup.s3.title": "Kostenloses lokales Modell auf Ihrem Rechner",
+      "setup.s3.body": "Starten Sie ein lokales Modell direkt auf Ihrem eigenen Computer mit <strong>Ollama</strong> oder <strong>llama.cpp</strong> — komplett offline und ohne laufende Kosten.",
+      "setup.faq.summary": "Sie nutzen ChatGPT Plus oder Claude Pro, haben aber keinen API-Schlüssel? Das sind zwei getrennte Dinge — 2-Minuten-Anleitung",
+      "setup.faq.body": "<p><strong>Warum das Browser-Abo nicht direkt gilt:</strong> Ein ChatGPT-Plus- oder Claude-Pro-Abo gilt nur für den Chat im Browser — Desktop-Apps nutzen einen separaten, verbrauchsabhängigen API-Schlüssel. Das ist kein zweites Monatsabo: Ein Arbeitsblatt kostet meist nur wenige Cent.</p><ol><li>Kostenloses Konto bei <a href=\"https://openrouter.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai</a> anlegen (ein Schlüssel bündelt Claude, GPT, Gemini und offene Modelle) und z. B. 5 € Guthaben aufladen.</li><li>Unter <strong>Keys → Create Key</strong> einen Schlüssel erstellen und kopieren (beginnt mit <code>sk-or-</code>).</li><li>In The Ivory Tower unter <strong>Einstellungen → Modelle</strong> den Schlüssel einfügen, Modell wählen und loslegen.</li></ol>",
 
-      "dl.index": "05 · DOWNLOAD · v0.2.9",
+      "dl.index": "05 · DOWNLOAD · v0.3.0",
       "dl.title": "The Ivory Tower herunterladen.",
-      "dl.lead": "Kostenlose, eigenständige Desktop-Apps direkt über GitHub Releases. Typst-Satz, PDF- und Word-Export sind bereits enthalten.",
+      "dl.lead": "Kostenlose, eigenständige Desktop-Apps direkt über GitHub Releases. Alles für druckfertiges PDF und bearbeitbares Word ist bereits enthalten.",
       "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg",
       "dl.mac.desc": "Fertige Mac-App: Datei öffnen, The Ivory Tower in den Programme-Ordner ziehen und direkt starten.",
       "dl.mac.cta": "Für macOS laden",
       "dl.linux.sub": "Ubuntu/Debian .deb · Portables .AppImage",
-      "dl.linux.desc": "Natives .deb-Paket für Ubuntu/Debian (inkl. AppArmor-Profil) oder ein portables Static-FUSE3-AppImage für Ubuntu 24.04+ ohne libfuse2.",
+      "dl.linux.desc": "Natives .deb-Paket für Ubuntu/Debian oder ein portables .AppImage, das unter Ubuntu 24.04+ und modernen Distributionen direkt läuft.",
       "dl.linux.deb": ".deb (Ubuntu)",
       "dl.linux.appimage": ".AppImage",
       "dl.win.sub": "Windows 10 & 11 · .exe",
       "dl.win.desc": "Klassischer Windows-Installer. Doppelklicken und installieren; alles für PDF- und Word-Export ist bereits dabei.",
       "dl.win.cta": "Für Windows laden",
-      "dl.meta.notes": "Release Notes (v0.2.9)",
+      "dl.meta.notes": "Release Notes (v0.3.0)",
+      "dl.meta.support": "Fragen? support@the-ivory-tower.app",
       "dl.trust.summary": "Erster Start unter macOS oder Windows? Kurzer Hinweis",
-      "dl.trust.body": "<p><strong>Warum diese Meldung erscheint:</strong> Apple und Microsoft verlangen kostenpflichtige Entwickler-Zertifikate (ab 99 €/Jahr), um die Erststart-Sperre zu überspringen. Da The Ivory Tower ein kostenloses, unabhängiges AGPL-3.0-Open-Source-Projekt ist, sind die Installer noch nicht notarisiert. Der gesamte Quellcode und die automatische GitHub-Actions-Build-Pipeline sind öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS meldet wegen des Download-Quarantäne-Flags <em>„ist beschädigt und kann nicht geöffnet werden“</em> (die App ist <strong>nicht</strong> beschädigt). Ziehen Sie <strong>Ivory Tower</strong> in den Programme-Ordner, öffnen Sie das <em>Terminal</em> und führen Sie einmalig aus: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Danach startet die App normal.</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
-      "dl.support.title": "Kostenlos & AGPL-3.0 Open Source",
-      "dl.support.sub": "Wenn The Ivory Tower Ihnen Zeit spart, können Sie die unabhängige Entwicklung gern mit einem Kaffee unterstützen.",
-      "dl.dev.title": "Für Entwickler",
-      "dl.dev.sub": "TypeScript-Verträge installieren oder das Open-Source-Monorepo ansehen.",
-      "dl.dev.copy": "Kopieren",
-      "dl.dev.copied": "Kopiert",
-      "dl.dev.github": "Quellcode auf GitHub",
+      "dl.trust.body": "<p><strong>Warum diese Meldung erscheint:</strong> Apple und Microsoft verlangen kostenpflichtige Entwickler-Zertifikate (ab 99 €/Jahr), um die Erststart-Sperre zu überspringen. Da The Ivory Tower ein kostenloses, unabhängiges Open-Source-Projekt ist, sind die Installer noch nicht notarisiert. Der gesamte Quellcode und die automatische GitHub-Actions-Build-Pipeline sind öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS meldet wegen des Download-Quarantäne-Flags <em>„ist beschädigt und kann nicht geöffnet werden“</em> (die App ist <strong>nicht</strong> beschädigt). Ziehen Sie <strong>Ivory Tower</strong> in den Programme-Ordner, öffnen Sie das <em>Terminal</em> und führen Sie einmalig aus: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Danach startet die App normal.</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
+      "dl.trust.clipNote": "Ein kurzes Schritt-für-Schritt-Video für macOS &amp; Windows folgt in Kürze. Hakt es beim ersten Start? Schreiben Sie gern an <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>.",
 
-      "arch.index": "06 · UNTER DER HAUBE",
-      "arch.title": "Zehn Module. Offene Architektur.",
-      "arch.lead": "Für Entwickler und IT-Teams: The Ivory Tower erweitert DeepSeek Harness (<code>dsh</code>) ausschließlich über öffentliche Plugin-Schnittstellen, mit über 91 % KV-Cache-Trefferquote und lokaler Kurs-Ablage.",
-      "arch.link": "Vollständige Architektur & TypeScript-Verträge auf GitHub lesen",
-      "arch.contrib.title": "Mitwirken & Beitragen",
-      "arch.contrib.body": "Einstieg über die <a href=\"https://github.com/janpauldahlke/the-ivory-tower#studio-laws\" target=\"_blank\" rel=\"noopener noreferrer\">Studio Laws &amp; Quickstart</a> in der <code>README.md</code>, die 10 Pakete unter <code>packages/</code> ansehen und vor einem Pull Request oder Issue mit <code>pnpm run ci</code> alle Tests und Konformitätsprüfungen lokal ausführen.",
-      "arch.r1.k": "Shell & Desktop",
-      "arch.r1.v": "Eigenständige Electron-Desktop-App + Paper-&-Ink-Arbeitsplatz nach Kursen organisiert (<code>~/IvoryTower/Courses/</code>).",
-      "arch.r2.k": "Steuerung & Gedächtnis",
-      "arch.r2.v": "<code>Planen · Schreiben · Prüfen</code>-Schalter (<code>dsh-regisseur</code>) + sprachwahrende Sitzungs-Kompaktierung (DE/EN).",
-      "arch.r3.k": "Setzerei & Bildtafeln",
-      "arch.r3.v": "Lokaler Typst-A4-Satz (<code>origin: 'human'</code>-Vorschlagsschutz), <code>.PDF</code>- &amp; <code>.DOCX</code>-Export sowie deterministische SVG-Bildtafeln.",
-      "arch.r4.k": "Wissen & Fundus",
-      "arch.r4.v": "SSRF-geschützte Web Missions + lokales SQLite-FTS5- &amp; SHA-256-Archiv (<code>dsh-fundus</code>) mit <code>passageId</code>-Zitatabgleich.",
-      "arch.r5.k": "Redaktionsarchiv",
-      "arch.r5.v": "Tokenfreies, SHA-256-verkettetes Aktivitätsjournal (<code>dsh-morgue</code> / <code>ledger.jsonl</code>) + <code>eu-ai-draft</code> → <code>eu-ai-reviewed</code>-Freigabe.",
+      "devCard.title": "Für Entwickler & IT-Teams",
+      "devCard.body": "Die 11-Module-Architektur (Zero-Fork), TypeScript-Verträge & den Quellcode ansehen.",
+      "devCard.arch": "Architektur",
+      "devCard.github": "GitHub",
 
       "footer.tagline": "Gemeinsam schreiben, ohne den Text aus der Hand zu geben.",
-      "footer.support": "Unterstützen (Ko-fi)",
+      "footer.arch": "Architektur",
       "footer.releases": "Releases",
-      "footer.license": "AGPL-3.0-Lizenz",
+      "footer.contact": "Support",
       "footer.legal": "Impressum & Datenschutz",
-      "footer.privacy": "Keine Cookies · Kein Tracking · Keine Drittanbieter-Anfragen",
-      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Jan Paul Dahlke</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
+      "footer.privacy": "Keine Cookies · Kein Tracking · Läuft lokal auf Ihrem Rechner",
+      "footer.builtOn": "Von <a href=\"https://github.com/janpauldahlke\" target=\"_blank\" rel=\"noopener noreferrer\">Hagbard Celine</a> · <a href=\"https://github.com/janpauldahlke/the-ivory-tower/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">AGPL-3.0</a> · <a href=\"llms.txt\">llms.txt</a>"
     }
   };
 
@@ -269,7 +241,7 @@
       en: {
         title: "Verified Research & Word-for-Word Quotes",
         meta: "DE · Civics · Class 10 · 1:33",
-        desc: "The studio looks up the official text of the German Basic Law (Art. 1 & Art. 20 GG), saves both sources to your local library, pulls the quotes verbatim without silent rewriting, and prepares a complete 3-page lesson packet.",
+        desc: "The app looks up the official text of the German Basic Law (Art. 1 & Art. 20 GG), saves both sources to your local library, pulls the quotes verbatim without silent rewriting, and prepares a complete 3-page lesson packet.",
         highlights: [
           "Guided web research checks that every source and figure actually appears on the page",
           "Primary quotes are inserted verbatim from the saved original with no silent paraphrasing",
@@ -279,7 +251,7 @@
       de: {
         title: "Geprüfte Recherche & wortgetreue Zitate",
         meta: "DE · Politik · Klasse 10 · 1:33",
-        desc: "Das Studio ruft die amtliche Textfassung von Art. 1 und Art. 20 GG ab, speichert beide Quellen lokal in der Bibliothek, übernimmt die Zitate wortgetreu ohne Umformulieren und erstellt ein komplettes 3-Seiten-Materialpaket.",
+        desc: "Die App ruft die amtliche Textfassung von Art. 1 und Art. 20 GG ab, speichert beide Quellen lokal in Ihrer Bibliothek, übernimmt die Zitate wortgetreu ohne Umformulieren und erstellt ein komplettes 3-Seiten-Materialpaket.",
         highlights: [
           "Die Web-Recherche prüft, ob jede Quelle und Zahl wirklich auf der abgerufenen Seite steht",
           "Originalzitate werden wortgetreu aus der gespeicherten Quelle übernommen",
@@ -292,21 +264,21 @@
       poster: "assets/posters/v2-02.jpg",
       tag: "Physics · PDF & Word",
       en: {
-        title: "Edit on Paper · Formulas, Diagrams & Word",
+        title: "Edit on Paper · Formulas, Graphics & Word",
         meta: "DE · Physics · Class 10 · 2:08",
-        desc: "A Class 10 physics heat-pump worksheet with clean math formulas and a crisp cycle diagram. Click directly on the page to edit in your own hand, accept an AI suggestion with one click, and export both print-ready PDF and editable Word.",
+        desc: "A Class 10 physics heat-pump worksheet with clean math formulas and a crisp cycle graphic. Click directly on the page to edit in your own hand, accept an AI suggestion with one click, and export both print-ready PDF and editable Word.",
         highlights: [
-          "Clean math formulas and a sharp, print-ready heat-pump cycle diagram",
+          "Clean math formulas and a sharp, print-ready heat-pump cycle graphic",
           "Click directly on the sheet to edit your own sentences without the AI overwriting them",
           "One-click proposal review, personal sign-off footer &amp; editable Word export"
         ]
       },
       de: {
-        title: "Direkt auf dem Blatt · Formeln, Schaubild & Word",
+        title: "Direkt auf dem Blatt · Formeln, Grafik & Word",
         meta: "DE · Physik · Klasse 10 · 2:08",
         desc: "Ein Physik-Arbeitsblatt (Klasse 10) zur Wärmepumpe mit sauber gesetzten Formeln und klarem Kreislauf-Schaubild. Direkt auf dem A4-Bogen selbst bearbeiten, KI-Vorschlag per Klick übernehmen und als PDF sowie Word-Datei exportieren.",
         highlights: [
-          "Sauber gesetzte Formeln und ein klares Kreislauf-Schaubild als Vektorgrafik",
+          "Sauber gesetzte Formeln und eine gestochen scharfe Kreislauf-Grafik für den Druck",
           "Direkt aufs Blatt klicken und selbst umschreiben, ohne dass die KI eigene Sätze überschreibt",
           "1-Klick-Übernahme von Vorschlägen, bewusste Freigabe &amp; editierbare Word-Datei"
         ]
@@ -317,19 +289,19 @@
       poster: "assets/posters/v2-03.jpg",
       tag: "Review Mode · 📌 Notes",
       en: {
-        title: "Strict Peer Review & Margin Notes",
+        title: "Locked Review Mode & Margin Notes",
         meta: "EN · Philosophy · Class 12/13 · 2:01",
         desc: "Building a Class 12/13 Political Philosophy seminar packet comparing Rawls and Nozick, then switching to locked <strong>Review</strong> mode so the AI critiques argument sharpness and pacing via non-printing 📌 margin notes without altering a single word.",
         highlights: [
-          "Two-page seminar packet with comparison table, concept diagram &amp; grading rubric",
+          "Two-page seminar packet with comparison table, concept graphic &amp; grading rubric",
           "Locked <strong>Review</strong> mode blocks edits so the AI leaves non-printing 📌 margin notes only",
           "Read and resolve feedback right on the page, then export to PDF &amp; Word"
         ]
       },
       de: {
-        title: "Lektorat & Randnotizen",
+        title: "Geschützter Prüfmodus & Randnotizen",
         meta: "EN · Philosophie · Klasse 12/13 · 2:01",
-        desc: "Ein englischsprachiges Seminar-Paket zu Rawls vs. Nozick. Im Modus <strong>Prüfen (Lektorat)</strong> sind alle Textänderungen gesperrt: Die KI heftet nur nicht druckende 📌-Randnotizen direkt an die betroffenen Abschnitte.",
+        desc: "Ein englischsprachiges Seminar-Paket zu Rawls vs. Nozick. Im Modus <strong>Prüfen</strong> sind alle Textänderungen gesperrt: Die KI heftet nur nicht druckende 📌-Randnotizen direkt an die betroffenen Abschnitte.",
         highlights: [
           "Zweiseitiges Seminar-Paket mit Vergleichstabelle, Schaubild &amp; Bewertungsraster",
           "Der Modus <strong>Prüfen</strong> sperrt Änderungen, sodass die KI nur 📌-Randnotizen hinterlässt",
@@ -345,14 +317,17 @@
 
   const trailerVideo = document.getElementById("trailer-video");
   const trailerOverlay = document.getElementById("trailer-play-overlay");
+  const trailerPlayBtn = document.getElementById("trailer-play-btn");
+  const trailerFsBtn = document.getElementById("trailer-fs-btn");
   const watchTrailerBtn = document.getElementById("watch-trailer-btn");
 
   const walkVideo = document.getElementById("walk-video");
   const walkOverlay = document.getElementById("walk-play-overlay");
+  const walkPlayBtn = document.getElementById("walk-play-btn");
+  const walkFsBtn = document.getElementById("walk-fs-btn");
   const walkPanel = document.getElementById("walk-panel");
   const walkTabs = Array.from(document.querySelectorAll(".walk-tab"));
   const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
-  const copyNpmBtn = document.getElementById("copy-npm-btn");
 
   function detectInitialLang() {
     const params = new URLSearchParams(window.location.search);
@@ -381,12 +356,15 @@
       }
     });
 
+    if (trailerFsBtn) trailerFsBtn.setAttribute("aria-label", dict["video.fullscreenAria"]);
+    if (walkFsBtn) walkFsBtn.setAttribute("aria-label", dict["video.fullscreenAria"]);
+
     langButtons.forEach((btn) => {
       btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
     });
 
     // Show an English-UI poster on the hero trailer in EN, German-UI poster in DE
-    if (trailerVideo.paused && trailerVideo.currentTime === 0) {
+    if (trailerVideo && trailerVideo.paused && trailerVideo.currentTime === 0) {
       trailerVideo.setAttribute(
         "poster",
         lang === "en" ? "assets/posters/v2-03.jpg" : "assets/posters/trailer.jpg"
@@ -452,12 +430,69 @@
     renderDemoText(demoKey);
   }
 
-  function bindVideoOverlay(video, overlay, otherVideo) {
-    overlay.addEventListener("click", () => {
-      if (otherVideo && !otherVideo.paused) otherVideo.pause();
-      overlay.classList.add("is-hidden");
+  function tryWebkitEnterFullscreen(video) {
+    if (typeof video.webkitEnterFullscreen !== "function") return false;
+    try {
+      video.webkitEnterFullscreen();
+      return true;
+    } catch (_) {
+      // On iOS Safari, calling webkitEnterFullscreen before HAVE_METADATA throws InvalidStateError.
+      video.addEventListener(
+        "loadedmetadata",
+        () => {
+          try {
+            video.webkitEnterFullscreen();
+          } catch (_) {
+            // ignore if user left gesture window
+          }
+        },
+        { once: true }
+      );
+      return false;
+    }
+  }
+
+  function enterNativeFullscreen(video, overlay, otherVideo) {
+    if (otherVideo && !otherVideo.paused) otherVideo.pause();
+    if (overlay) overlay.classList.add("is-hidden");
+
+    // Start playback without awaiting so the browser preserves user activation for fullscreen.
+    if (video.paused) {
       video.play().catch(() => {});
-    });
+    }
+
+    if (typeof video.requestFullscreen === "function") {
+      const req = video.requestFullscreen();
+      if (req && typeof req.catch === "function") {
+        req.catch(() => {
+          tryWebkitEnterFullscreen(video);
+        });
+      }
+    } else if (typeof video.webkitEnterFullscreen === "function") {
+      tryWebkitEnterFullscreen(video);
+    } else if (typeof video.webkitRequestFullscreen === "function") {
+      try {
+        video.webkitRequestFullscreen();
+      } catch (_) {
+        // ignore
+      }
+    }
+  }
+
+  function bindVideoControls(video, overlay, playBtn, fsBtn, otherVideo) {
+    if (playBtn) {
+      playBtn.addEventListener("click", () => {
+        if (otherVideo && !otherVideo.paused) otherVideo.pause();
+        overlay.classList.add("is-hidden");
+        video.play().catch(() => {});
+      });
+    }
+
+    if (fsBtn) {
+      fsBtn.addEventListener("click", () => {
+        enterNativeFullscreen(video, overlay, otherVideo);
+      });
+    }
 
     video.addEventListener("play", () => {
       if (otherVideo && !otherVideo.paused) otherVideo.pause();
@@ -469,15 +504,17 @@
     });
   }
 
-  bindVideoOverlay(trailerVideo, trailerOverlay, walkVideo);
-  bindVideoOverlay(walkVideo, walkOverlay, trailerVideo);
+  bindVideoControls(trailerVideo, trailerOverlay, trailerPlayBtn, trailerFsBtn, walkVideo);
+  bindVideoControls(walkVideo, walkOverlay, walkPlayBtn, walkFsBtn, trailerVideo);
 
-  watchTrailerBtn.addEventListener("click", () => {
-    document.getElementById("trailer-stage").scrollIntoView({ behavior: "smooth", block: "center" });
-    if (!walkVideo.paused) walkVideo.pause();
-    trailerOverlay.classList.add("is-hidden");
-    trailerVideo.play().catch(() => {});
-  });
+  if (watchTrailerBtn) {
+    watchTrailerBtn.addEventListener("click", () => {
+      document.getElementById("trailer-stage").scrollIntoView({ behavior: "smooth", block: "center" });
+      if (!walkVideo.paused) walkVideo.pause();
+      trailerOverlay.classList.add("is-hidden");
+      trailerVideo.play().catch(() => {});
+    });
+  }
 
   walkTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -488,25 +525,6 @@
 
   langButtons.forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
-  });
-
-  copyNpmBtn.addEventListener("click", () => {
-    const cmd = "npm install the-ivory-tower";
-    const done = () => {
-      const dict = I18N[currentLang] || I18N.en;
-      copyNpmBtn.textContent = dict["dl.dev.copied"];
-      copyNpmBtn.classList.add("is-copied");
-      window.setTimeout(() => {
-        copyNpmBtn.textContent = (I18N[currentLang] || I18N.en)["dl.dev.copy"];
-        copyNpmBtn.classList.remove("is-copied");
-      }, 1800);
-    };
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(cmd).then(done).catch(done);
-    } else {
-      done();
-    }
   });
 
   // Initialize language & demo, then fade in cleanly (zero FOUC / language flash)
