@@ -19,7 +19,7 @@ The Ivory Tower is a standalone desktop co-authoring studio (Electron 44 wrappin
   - Windows (x64 `.exe`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-win-x64.exe
   - Checksums: https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/SHA256SUMS.txt
 - **npm Package (TypeScript Contracts):** https://www.npmjs.com/package/the-ivory-tower (`0.3.0`)
-- **License:** GNU AGPL-3.0-or-later for the 11 runtime Studio modules & desktop wrapper; `MIT` for `dsh-build-tools` and external companion `dsh-cache-pilot@0.1.1`. Free, no SaaS subscription, no telemetry, no tracking cookies; commercial licenses available on request at `support@the-ivory-tower.app`.
+- **License:** GNU AGPL-3.0-or-later for the 11 runtime Studio modules & desktop wrapper; `MIT` for `dsh-build-tools` and external companion `dsh-cache-pilot@0.1.2`. Free, no SaaS subscription, no telemetry, no tracking cookies; commercial licenses available on request at `support@the-ivory-tower.app`.
 - **Platforms:** macOS (Apple Silicon `.dmg`), Linux (`.deb` & static-FUSE3 `.AppImage`), Windows (x64 `.exe`)
 
 ## Shipped Capabilities (`v0.3.0`)
@@ -32,10 +32,10 @@ The Ivory Tower is a standalone desktop co-authoring studio (Electron 44 wrappin
 
 ## Architecture (`v0.3.0`)
 
-Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.1.1` (headless KV-cache metering, `91%+` prefix hit rate) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
+Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.1.2` (headless KV-cache metering, `91%+` prefix hit rate) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
 
 1. **Shell & Desktop:** `apps/ivory-desktop` + `dsh-ivory-shell`
-2. **Control & Context:** `dsh-regisseur`, `dsh-compaction-studio` + external `dsh-cache-pilot@0.1.1` (`MIT`)
+2. **Control & Context:** `dsh-regisseur`, `dsh-compaction-studio` + external `dsh-cache-pilot@0.1.2` (`MIT`)
 3. **Craft:** `dsh-galley`, `dsh-galley-templates`, `dsh-plates`
 4. **Knowledge & Craft Memory:** `dsh-fundus`, `dsh-echo`, `dsh-web-missions`, `dsh-web-discovery`
 5. **Compliance:** `dsh-morgue`

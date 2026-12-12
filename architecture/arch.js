@@ -12,9 +12,9 @@
       "arch.back": "← Back to The Ivory Tower",
       "arch.eyebrow": "Technical Architecture · Zero-Fork on dsh · v0.3.0",
       "arch.title": "Eleven runtime modules. One zero-fork architecture.",
-      "arch.lead": "For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.1.1</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, <code>91%+</code> KV-cache prefix hit rate, and plain local course folders (<code>~/IvoryTower/Courses/</code>).",
+      "arch.lead": "For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.1.2</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, <code>91%+</code> KV-cache prefix hit rate, and plain local course folders (<code>~/IvoryTower/Courses/</code>).",
       "arch.f1": "11 runtime modules · AGPL-3.0-or-later",
-      "arch.f2": "dsh-cache-pilot@0.1.1 · MIT · 91%+ KV-cache hit rate",
+      "arch.f2": "dsh-cache-pilot@0.1.2 · MIT · 91%+ KV-cache hit rate",
       "arch.f3": "Electron 44 · @deepseek-ai/dsh@0.2.2-rc.5 · Zero-Fork",
       "arch.f4": "dsh-build-tools · MIT · Local ~/IvoryTower/Courses/",
 
@@ -82,9 +82,9 @@
       "arch.back": "← Zurück zu The Ivory Tower",
       "arch.eyebrow": "Technische Architektur · Zero-Fork auf dsh · v0.3.0",
       "arch.title": "Elf Laufzeit-Module. Eine Zero-Fork-Architektur.",
-      "arch.lead": "Für Entwickler, Mitwirkende und IT-Teams: The Ivory Tower liefert <strong>11 Laufzeit-Studio-Module</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>) sowie den externen MIT-Begleiter <code>dsh-cache-pilot@0.1.1</code>. Die Desktop-App (<code>apps/ivory-desktop</code>, Electron 44) bindet Upstream-<code>@deepseek-ai/dsh@0.2.2-rc.5</code> strikt über öffentliche Plugin-Schnittstellen ein — kein Fork, <code>91%+</code> KV-Cache-Präfix-Trefferquote und lokale Kursordner (<code>~/IvoryTower/Courses/</code>).",
+      "arch.lead": "Für Entwickler, Mitwirkende und IT-Teams: The Ivory Tower liefert <strong>11 Laufzeit-Studio-Module</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>) sowie den externen MIT-Begleiter <code>dsh-cache-pilot@0.1.2</code>. Die Desktop-App (<code>apps/ivory-desktop</code>, Electron 44) bindet Upstream-<code>@deepseek-ai/dsh@0.2.2-rc.5</code> strikt über öffentliche Plugin-Schnittstellen ein — kein Fork, <code>91%+</code> KV-Cache-Präfix-Trefferquote und lokale Kursordner (<code>~/IvoryTower/Courses/</code>).",
       "arch.f1": "11 Laufzeit-Module · AGPL-3.0-or-later",
-      "arch.f2": "dsh-cache-pilot@0.1.1 · MIT · 91%+ KV-Cache-Quote",
+      "arch.f2": "dsh-cache-pilot@0.1.2 · MIT · 91%+ KV-Cache-Quote",
       "arch.f3": "Electron 44 · @deepseek-ai/dsh@0.2.2-rc.5 · Zero-Fork",
       "arch.f4": "dsh-build-tools · MIT · Lokal ~/IvoryTower/Courses/",
 
