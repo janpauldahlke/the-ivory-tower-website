@@ -57,7 +57,7 @@
         "applicationCategory": "ProductivityApplication",
         "operatingSystem": "macOS, Linux, Windows",
         "softwareVersion": "0.3.0",
-        "datePublished": "2026-12-12",
+        "datePublished": "2026-12-14",
         "isAccessibleForFree": true,
         "license": "https://www.gnu.org/licenses/agpl-3.0.html",
         "description": "A calm, local desktop writing studio for teachers, academics, and serious writers. Co-author directly on a print-ready A4 page with locked human paragraphs, word-for-word verified quotes from your own library, crisp print graphics, locked Review mode, and 1-click PDF or Word export.",
@@ -556,7 +556,7 @@
                 </svg>
                 <div>
                   <h3 class="os-name">macOS</h3>
-                  <p class="os-sub" data-i18n="dl.mac.sub">Apple Silicon (M1–M4) · .dmg</p>
+                  <p class="os-sub" data-i18n="dl.mac.sub">Apple Silicon (M1–M4) · .dmg · 405.8 MiB</p>
                 </div>
               </div>
               <p class="os-desc" data-i18n="dl.mac.desc">
@@ -580,7 +580,7 @@
                 </svg>
                 <div>
                   <h3 class="os-name">Linux</h3>
-                  <p class="os-sub" data-i18n="dl.linux.sub">Ubuntu/Debian .deb · Portable .AppImage</p>
+                  <p class="os-sub" data-i18n="dl.linux.sub">.deb (256.6 MiB) · .AppImage (317.0 MiB)</p>
                 </div>
               </div>
               <p class="os-desc" data-i18n="dl.linux.desc">
@@ -606,7 +606,7 @@
                 </svg>
                 <div>
                   <h3 class="os-name">Windows</h3>
-                  <p class="os-sub" data-i18n="dl.win.sub">Windows 10 &amp; 11 · .exe</p>
+                  <p class="os-sub" data-i18n="dl.win.sub">Windows 10 &amp; 11 · .exe · 344.7 MiB</p>
                 </div>
               </div>
               <p class="os-desc" data-i18n="dl.win.desc">
@@ -626,6 +626,60 @@
             <span aria-hidden="true">·</span>
             <a href="mailto:support@the-ivory-tower.app" data-i18n="dl.meta.support">Need help? support@the-ivory-tower.app</a>
           </p>
+
+          <!-- What's New in v0.3.0 -->
+          <div class="release-highlights" aria-label="What's new in v0.3.0">
+            <div class="release-highlights-head">
+              <h3 class="release-highlights-title" data-i18n="dl.whatsNew.title">What's new in v0.3.0</h3>
+              <span class="release-highlights-tag">v0.3.0</span>
+            </div>
+            <ul class="release-highlights-list" data-i18n="dl.whatsNew.list">
+              <li><strong>Human Library (Fundus) + Local-First Vision Auto-Tagger:</strong> Source-first library view with AND/OR tags, 1-click verbatim passage &amp; image insertion into Galley, and zero-history local $0 vision auto-tagging (plus manual lightbox tag editing when no vision model is active).</li>
+              <li><strong>Affirmative Craft Memory (Echo) &amp; Ivory Tower Drawer:</strong> Opt-in cross-session preference memory (zero student PII) and a calm left-sidebar Tower Drawer with real opt-out toggles for Morgue, Echo, and Cache Pilot.</li>
+              <li><strong>Runaway Cost Circuit Breaker (<code>dsh-cache-pilot@0.2.0</code>):</strong> Headless KV-cache &amp; spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops.</li>
+              <li><strong>Cross-OS Update Notifier &amp; Opt-In Issue Reporting:</strong> Built-in GitHub release update checks and scrubbed opt-in diagnostics.</li>
+            </ul>
+          </div>
+
+          <details class="launch-note" id="checksums">
+            <summary data-i18n="dl.checksums.summary">SHA-256 checksums for v0.3.0 installers</summary>
+            <div class="launch-note-body">
+              <ul class="checksum-list">
+                <li class="checksum-item">
+                  <div class="checksum-row-top">
+                    <span class="checksum-file">IvoryTower-0.3.0-mac-arm64.dmg</span>
+                    <span class="checksum-size">macOS Apple Silicon · 405.8 MiB</span>
+                  </div>
+                  <code class="checksum-hash">5aece5394da92aa2a80304c371277fec72de595f37b8f2e53b2c9a385fafa41c</code>
+                </li>
+                <li class="checksum-item">
+                  <div class="checksum-row-top">
+                    <span class="checksum-file">IvoryTower-0.3.0-linux-amd64.deb</span>
+                    <span class="checksum-size">Linux Debian / Ubuntu · 256.6 MiB</span>
+                  </div>
+                  <code class="checksum-hash">ddf960bd6abe0ac859581579e95a5279bd12c2a4db34bb79989a2ad9de32c415</code>
+                </li>
+                <li class="checksum-item">
+                  <div class="checksum-row-top">
+                    <span class="checksum-file">IvoryTower-0.3.0-linux-x86_64.AppImage</span>
+                    <span class="checksum-size">Linux AppImage · 317.0 MiB</span>
+                  </div>
+                  <code class="checksum-hash">252a4059c18f0a11ce7ee0f552be7bcb2ad9107db6d164f9058908cfef7667dc</code>
+                </li>
+                <li class="checksum-item">
+                  <div class="checksum-row-top">
+                    <span class="checksum-file">IvoryTower-0.3.0-win-x64.exe</span>
+                    <span class="checksum-size">Windows x64 · 344.7 MiB</span>
+                  </div>
+                  <code class="checksum-hash">71da2666e8f7997d8bb903ec60b53e9b728af792ddedf6f00cd60edf7642944a</code>
+                </li>
+              </ul>
+              <div class="checksum-actions">
+                <a href="https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer" data-i18n="dl.checksums.raw">Download raw SHA256SUMS.txt ↗</a>
+                <button type="button" class="btn btn-outline btn-sm" id="copy-sha256-btn" data-i18n="dl.checksums.copy">Copy SHA256SUMS</button>
+              </div>
+            </div>
+          </details>
 
           <details class="launch-note">
             <summary data-i18n="dl.trust.summary">First time opening on macOS or Windows? Read this quick note</summary>

@@ -20,7 +20,7 @@ python3 -m http.server 8080
 
 - `index.html`, `styles.css`, `app.js` — end-user Paper & Ink landing page
 - `de/index.html` — German entry route redirecting cleanly to `/?lang=de`
-- `architecture/index.html`, `architecture/arch.js` — dedicated bilingual technical architecture page (11 runtime Studio modules + `dsh-build-tools` + `dsh-cache-pilot@0.1.2`)
+- `architecture/index.html`, `architecture/arch.js` — dedicated bilingual technical architecture page (11 runtime Studio modules + `dsh-build-tools` + `dsh-cache-pilot@0.2.0`)
 - `impressum.html` — German legal notice & privacy policy (§ 5 DDG / GDPR)
 - `llms.txt`, `sitemap.xml`, `robots.txt`, `_headers`, `CNAME` — metadata, headers & custom domain (`the-ivory-tower.app`)
 - `assets/videos/` — overview trailer + 3 1080p walkthroughs (`+faststart` H.264 MP4)

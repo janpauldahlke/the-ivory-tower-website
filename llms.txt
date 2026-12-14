@@ -1,6 +1,6 @@
 # The Ivory Tower
 
-> Like Google Docs, except the other cursor is your AI. A free, local-first, paper-first document, research & vector-plate studio built zero-fork on DeepSeek Harness (`dsh`) by Hagbard Celine. AGPL-3.0-or-later Open Source (`v0.3.0`, released `2026-12-12`).
+> Like Google Docs, except the other cursor is your AI. A free, local-first, paper-first document, research & vector-plate studio built zero-fork on DeepSeek Harness (`dsh`) by Hagbard Celine. AGPL-3.0-or-later Open Source (`v0.3.0`, released `2026-12-14`).
 
 ## Overview
 
@@ -11,31 +11,31 @@ The Ivory Tower is a standalone desktop co-authoring studio (Electron 44 wrappin
 - **Author:** Hagbard Celine (https://github.com/janpauldahlke · https://www.linkedin.com/in/janpauldahlke/)
 - **Support Email:** `support@the-ivory-tower.app`
 - **Source Repository:** https://github.com/janpauldahlke/the-ivory-tower
-- **Desktop Downloads (`v0.3.0` GitHub Releases, released `2026-12-12`):**
+- **Desktop Downloads (`v0.3.0` GitHub Releases, released `2026-12-14`):**
   - Release Page: https://github.com/janpauldahlke/the-ivory-tower/releases/tag/v0.3.0
-  - macOS (Apple Silicon M1–M4 `.dmg`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-mac-arm64.dmg
-  - Linux (Ubuntu/Debian `.deb` w/ AppArmor): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-linux-amd64.deb
-  - Linux (x86_64 static-FUSE3 `.AppImage`, Ubuntu 24.04+): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-linux-x86_64.AppImage
-  - Windows (x64 `.exe`): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-win-x64.exe
+  - macOS (Apple Silicon M1–M4 `.dmg`, 405.8 MiB): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-mac-arm64.dmg (`SHA-256: 5aece5394da92aa2a80304c371277fec72de595f37b8f2e53b2c9a385fafa41c`)
+  - Linux (Ubuntu/Debian `.deb` w/ AppArmor, 256.6 MiB): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-linux-amd64.deb (`SHA-256: ddf960bd6abe0ac859581579e95a5279bd12c2a4db34bb79989a2ad9de32c415`)
+  - Linux (x86_64 static-FUSE3 `.AppImage`, Ubuntu 24.04+, 317.0 MiB): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-linux-x86_64.AppImage (`SHA-256: 252a4059c18f0a11ce7ee0f552be7bcb2ad9107db6d164f9058908cfef7667dc`)
+  - Windows (x64 `.exe`, 344.7 MiB): https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-win-x64.exe (`SHA-256: 71da2666e8f7997d8bb903ec60b53e9b728af792ddedf6f00cd60edf7642944a`)
   - Checksums: https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/SHA256SUMS.txt
 - **npm Package (TypeScript Contracts):** https://www.npmjs.com/package/the-ivory-tower (`0.3.0`)
-- **License:** GNU AGPL-3.0-or-later for the 11 runtime Studio modules & desktop wrapper; `MIT` for `dsh-build-tools` and external companion `dsh-cache-pilot@0.1.2`. Free, no SaaS subscription, no telemetry, no tracking cookies; commercial licenses available on request at `support@the-ivory-tower.app`.
+- **License:** GNU AGPL-3.0-or-later for the 11 runtime Studio modules & desktop wrapper; `MIT` for `dsh-build-tools` and external companion `dsh-cache-pilot@0.2.0`. Free, no SaaS subscription, no telemetry, no tracking cookies; commercial licenses available on request at `support@the-ivory-tower.app`.
 - **Platforms:** macOS (Apple Silicon `.dmg`), Linux (`.deb` & static-FUSE3 `.AppImage`), Windows (x64 `.exe`)
 
 ## Shipped Capabilities (`v0.3.0`)
 
 1. **Write Directly on the A4 Sheet (`dsh-galley` + `dsh-galley-templates`):** Live local A4/Letter Typst typesetting rendered from a typed 8-block AST through fixed deterministic Typst templates. Click any paragraph, table, or formula to edit directly inside a floating Paper-Card (`0 ms`, zero AI calls). Human-authored blocks lock to `origin: 'human'`; AI revisions arrive as reviewable proposals with 1-click zero-LLM `Accept & PDF`. Export to print-ready `.pdf`, editable `.docx`, or raw `.typ`.
-2. **Your Own Library & Word-for-Word Verified Quotes (`dsh-fundus` + `dsh-web-missions` + `dsh-web-discovery`):** Bounded, SSRF-guarded web research (`discover → fetch → verify`) paired with a local SQLite FTS5 + SHA-256 Human Library indexing `.docx`, `.odt`, `.pdf`, `.md`, `.csv`, and images (MediaGrid). Insert verified quotes and images right onto the page (`+ Block → From Library…`) with cryptographic `passageId` hydration and zero silent paraphrasing.
+2. **Your Own Library, Local Vision Auto-Tagger & Word-for-Word Verified Quotes (`dsh-fundus` + `dsh-web-missions` + `dsh-web-discovery`):** Bounded, SSRF-guarded web research (`discover → fetch → verify`) paired with a local SQLite FTS5 + SHA-256 Human Library indexing `.docx`, `.odt`, `.pdf`, `.md`, `.csv`, and images (MediaGrid) with AND/OR tags and zero-history local $0 vision auto-tagging (plus manual lightbox tag editing). Insert verified quotes and images right onto the page (`+ Block → From Library…`) with cryptographic `passageId` hydration and zero silent paraphrasing.
 3. **Crisp Print Graphics & Locked Review Mode (`dsh-plates` + `dsh-regisseur`):** Deterministic vector SVG timelines, charts, causal flows, and worksheet exercises with zero garbled raster text. Switch to locked `Review` (*Prüfen*) posture so the AI cannot alter a single word and can only attach non-printing `📌` margin notes.
-4. **Opt-in Local Craft Memory (`dsh-echo`):** Opt-in 4-Pin `COLD → WARM → HOT` affirmative craft memory that remembers course and formatting preferences across sessions. Stored strictly locally on the user's computer (no student data), toggleable anytime in the Plane 3 Ivory Tower Drawer.
-5. **Works With the AI You Already Use & Honest Trust (`dsh-ivory-shell` + `dsh-morgue`):** Connects to existing cloud keys (OpenAI, Anthropic, OpenRouter), school/university/company AI gateways, or free local models (`Ollama`, `llama.cpp`). Quiet in-app SemVer update checks, opt-in Tier-1 **Report Issue** helper (GitHub Issue, email to `support@the-ivory-tower.app`, or Copy Report — nothing ever sent automatically), zero-prompt-token SHA-256 hash-chained editorial journal (`ledger.jsonl`, pure Redux replay), and optional `eu-ai-draft` → `eu-ai-reviewed` print footers.
+4. **Opt-in Local Craft Memory & Plane 3 Ivory Tower Drawer (`dsh-echo` + `dsh-ivory-shell`):** Opt-in 4-Pin `COLD → WARM → HOT` affirmative craft memory that remembers course and formatting preferences across sessions (zero student PII), paired with a calm left-sidebar Tower Drawer offering real opt-out toggles for Morgue, Echo, and Cache Pilot.
+5. **Works With the AI You Already Use, Cost Guard & Honest Trust (`dsh-cache-pilot@0.2.0` + `dsh-ivory-shell` + `dsh-morgue`):** Connects to existing cloud keys (OpenAI, Anthropic, OpenRouter), school/university/company AI gateways, or free local models (`Ollama`, `llama.cpp`). Includes the headless KV-cache & spend-velocity Runaway Cost Circuit Breaker (`dsh-cache-pilot@0.2.0`), quiet in-app SemVer update checks, opt-in Tier-1 **Report Issue** helper (GitHub Issue, email to `support@the-ivory-tower.app`, or Copy Report — nothing ever sent automatically), zero-prompt-token SHA-256 hash-chained editorial journal (`ledger.jsonl`, pure Redux replay), and optional `eu-ai-draft` → `eu-ai-reviewed` print footers.
 
 ## Architecture (`v0.3.0`)
 
-Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.1.2` (headless KV-cache metering, `91%+` prefix hit rate) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
+Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.2.0` (headless KV-cache metering, `91%+` prefix hit rate, Runaway Cost Circuit Breaker) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
 
 1. **Shell & Desktop:** `apps/ivory-desktop` + `dsh-ivory-shell`
-2. **Control & Context:** `dsh-regisseur`, `dsh-compaction-studio` + external `dsh-cache-pilot@0.1.2` (`MIT`)
+2. **Control & Context:** `dsh-regisseur`, `dsh-compaction-studio` + external `dsh-cache-pilot@0.2.0` (`MIT`)
 3. **Craft:** `dsh-galley`, `dsh-galley-templates`, `dsh-plates`
 4. **Knowledge & Craft Memory:** `dsh-fundus`, `dsh-echo`, `dsh-web-missions`, `dsh-web-discovery`
 5. **Compliance:** `dsh-morgue`

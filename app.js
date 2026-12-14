@@ -86,18 +86,24 @@
       "dl.index": "05 · DOWNLOAD · v0.3.0",
       "dl.title": "Download The Ivory Tower.",
       "dl.lead": "Free, self-contained desktop apps hosted on GitHub Releases. Everything needed for print-ready PDF and editable Word export is bundled inside.",
-      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg",
+      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405.8 MiB",
       "dl.mac.desc": "Ready-to-open Mac app. Open the disk image, drag The Ivory Tower into Applications, and start writing.",
       "dl.mac.cta": "Download for macOS",
-      "dl.linux.sub": "Ubuntu/Debian .deb · Portable .AppImage",
+      "dl.linux.sub": ".deb (256.6 MiB) · .AppImage (317.0 MiB)",
       "dl.linux.desc": "Native .deb installer for Ubuntu/Debian or a portable .AppImage that runs out of the box on Ubuntu 24.04+ and modern distributions.",
       "dl.linux.deb": ".deb (Ubuntu)",
       "dl.linux.appimage": ".AppImage",
-      "dl.win.sub": "Windows 10 & 11 · .exe",
+      "dl.win.sub": "Windows 10 & 11 · .exe · 344.7 MiB",
       "dl.win.desc": "Standard Windows installer. Double-click to install; everything needed for PDF and Word export is bundled inside.",
       "dl.win.cta": "Download for Windows",
       "dl.meta.notes": "Release notes (v0.3.0)",
       "dl.meta.support": "Need help? support@the-ivory-tower.app",
+      "dl.whatsNew.title": "What's new in v0.3.0",
+      "dl.whatsNew.list": "<li><strong>Human Library (Fundus) + Local-First Vision Auto-Tagger:</strong> Source-first library view with AND/OR tags, 1-click verbatim passage &amp; image insertion into Galley, and zero-history local $0 vision auto-tagging (plus manual lightbox tag editing when no vision model is active).</li><li><strong>Affirmative Craft Memory (Echo) &amp; Ivory Tower Drawer:</strong> Opt-in cross-session preference memory (zero student PII) and a calm left-sidebar Tower Drawer with real opt-out toggles for Morgue, Echo, and Cache Pilot.</li><li><strong>Runaway Cost Circuit Breaker (<code>dsh-cache-pilot@0.2.0</code>):</strong> Headless KV-cache &amp; spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops.</li><li><strong>Cross-OS Update Notifier &amp; Opt-In Issue Reporting:</strong> Built-in GitHub release update checks and scrubbed opt-in diagnostics.</li>",
+      "dl.checksums.summary": "SHA-256 checksums for v0.3.0 installers",
+      "dl.checksums.raw": "Download raw SHA256SUMS.txt ↗",
+      "dl.checksums.copy": "Copy SHA256SUMS",
+      "dl.checksums.copied": "Copied",
       "dl.trust.summary": "First time opening on macOS or Windows? Read this quick note",
       "dl.trust.body": "<p><strong>Why you see a warning:</strong> Apple and Microsoft charge paid developer signing fees (€99+/year) to skip their first-launch gate. Because The Ivory Tower is a free, independent open-source app, our installers are not notarized yet. Every line of source code and the automated GitHub Actions build are public, and checksums are published in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS may show <em>\"is damaged and can't be opened\"</em> because of Apple's download quarantine flag (the app is <strong>not</strong> damaged). Drag <strong>Ivory Tower</strong> into Applications, open <em>Terminal</em>, and run once: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Afterwards it opens normally.</li><li><strong>Windows:</strong> On the SmartScreen prompt, click <strong>More info</strong> → <strong>Run anyway</strong>.</li></ul>",
       "dl.trust.clipNote": "Short step-by-step clip for macOS &amp; Windows coming shortly. Stuck on first launch? Email <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>.",
@@ -202,18 +208,24 @@
       "dl.index": "05 · DOWNLOAD · v0.3.0",
       "dl.title": "The Ivory Tower herunterladen.",
       "dl.lead": "Kostenlose, eigenständige Desktop-Apps direkt über GitHub Releases. Alles für druckfertiges PDF und bearbeitbares Word ist bereits enthalten.",
-      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg",
+      "dl.mac.sub": "Apple Silicon (M1–M4) · .dmg · 405,8 MiB",
       "dl.mac.desc": "Fertige Mac-App: Datei öffnen, The Ivory Tower in den Programme-Ordner ziehen und direkt starten.",
       "dl.mac.cta": "Für macOS laden",
-      "dl.linux.sub": "Ubuntu/Debian .deb · Portables .AppImage",
+      "dl.linux.sub": ".deb (256,6 MiB) · .AppImage (317,0 MiB)",
       "dl.linux.desc": "Natives .deb-Paket für Ubuntu/Debian oder ein portables .AppImage, das unter Ubuntu 24.04+ und modernen Distributionen direkt läuft.",
       "dl.linux.deb": ".deb (Ubuntu)",
       "dl.linux.appimage": ".AppImage",
-      "dl.win.sub": "Windows 10 & 11 · .exe",
+      "dl.win.sub": "Windows 10 & 11 · .exe · 344,7 MiB",
       "dl.win.desc": "Klassischer Windows-Installer. Doppelklicken und installieren; alles für PDF- und Word-Export ist bereits dabei.",
       "dl.win.cta": "Für Windows laden",
       "dl.meta.notes": "Release Notes (v0.3.0)",
       "dl.meta.support": "Fragen? support@the-ivory-tower.app",
+      "dl.whatsNew.title": "Neu in v0.3.0",
+      "dl.whatsNew.list": "<li><strong>Lokale Bibliothek (Fundus) + lokaler Vision-Auto-Tagger:</strong> Quellenorientierte Bibliotheksansicht mit UND/ODER-Tags, 1-Klick-Einfügen wortgetreuer Zitate und Bilder aufs Blatt sowie verlaufsfreies, kostenloses lokales Vision-Auto-Tagging (plus manuelle Tag-Bearbeitung im Lightbox-Dialog ohne Vision-Modell).</li><li><strong>Handwerks-Gedächtnis (Echo) &amp; Ivory-Tower-Seitenleiste:</strong> Freiwilliges, sitzungsübergreifendes Präferenz-Gedächtnis (ohne Schülerdaten) und eine ruhige linke Seitenleiste mit echten Opt-out-Schaltern für Morgue, Echo und Cache Pilot.</li><li><strong>Kosten-Schutzschalter (<code>dsh-cache-pilot@0.2.0</code>):</strong> Headless-KV-Cache- und Ausgaben-Wächter, der sowohl Cloud-APIs als auch lokale GPUs vor Endlosschleifen schützt.</li><li><strong>Plattformübergreifende Update-Prüfung &amp; freiwillige Fehlerberichte:</strong> Eingebaute GitHub-Release-Prüfung und bereinigte, rein freiwillige Diagnoseberichte.</li>",
+      "dl.checksums.summary": "SHA-256-Prüfsummen für die v0.3.0-Installer",
+      "dl.checksums.raw": "SHA256SUMS.txt direkt laden ↗",
+      "dl.checksums.copy": "SHA256SUMS kopieren",
+      "dl.checksums.copied": "Kopiert",
       "dl.trust.summary": "Erster Start unter macOS oder Windows? Kurzer Hinweis",
       "dl.trust.body": "<p><strong>Warum diese Meldung erscheint:</strong> Apple und Microsoft verlangen kostenpflichtige Entwickler-Zertifikate (ab 99 €/Jahr), um die Erststart-Sperre zu überspringen. Da The Ivory Tower ein kostenloses, unabhängiges Open-Source-Projekt ist, sind die Installer noch nicht notarisiert. Der gesamte Quellcode und die automatische GitHub-Actions-Build-Pipeline sind öffentlich einsehbar, und alle Prüfsummen liegen in <code>SHA256SUMS.txt</code>.</p><ul><li><strong>macOS (Sequoia / Tahoe):</strong> macOS meldet wegen des Download-Quarantäne-Flags <em>„ist beschädigt und kann nicht geöffnet werden“</em> (die App ist <strong>nicht</strong> beschädigt). Ziehen Sie <strong>Ivory Tower</strong> in den Programme-Ordner, öffnen Sie das <em>Terminal</em> und führen Sie einmalig aus: <code>xattr -cr \"/Applications/Ivory Tower.app\"</code>. Danach startet die App normal.</li><li><strong>Windows:</strong> Im SmartScreen-Hinweis auf <strong>Weitere Informationen</strong> → <strong>Trotzdem ausführen</strong> klicken.</li></ul>",
       "dl.trust.clipNote": "Ein kurzes Schritt-für-Schritt-Video für macOS &amp; Windows folgt in Kürze. Hakt es beim ersten Start? Schreiben Sie gern an <a href=\"mailto:support@the-ivory-tower.app\">support@the-ivory-tower.app</a>.",
@@ -526,6 +538,31 @@
   langButtons.forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
   });
+
+  const copySha256Btn = document.getElementById("copy-sha256-btn");
+  if (copySha256Btn) {
+    const SHA256SUMS_RAW = [
+      "252a4059c18f0a11ce7ee0f552be7bcb2ad9107db6d164f9058908cfef7667dc  IvoryTower-0.3.0-linux-x86_64.AppImage",
+      "ddf960bd6abe0ac859581579e95a5279bd12c2a4db34bb79989a2ad9de32c415  IvoryTower-0.3.0-linux-amd64.deb",
+      "5aece5394da92aa2a80304c371277fec72de595f37b8f2e53b2c9a385fafa41c  IvoryTower-0.3.0-mac-arm64.dmg",
+      "71da2666e8f7997d8bb903ec60b53e9b728af792ddedf6f00cd60edf7642944a  IvoryTower-0.3.0-win-x64.exe"
+    ].join("\n");
+
+    copySha256Btn.addEventListener("click", () => {
+      const done = () => {
+        const dict = I18N[currentLang] || I18N.en;
+        copySha256Btn.textContent = dict["dl.checksums.copied"];
+        window.setTimeout(() => {
+          copySha256Btn.textContent = (I18N[currentLang] || I18N.en)["dl.checksums.copy"];
+        }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(SHA256SUMS_RAW).then(done).catch(done);
+      } else {
+        done();
+      }
+    });
+  }
 
   // Initialize language & demo, then fade in cleanly (zero FOUC / language flash)
   applyLanguage(currentLang);
