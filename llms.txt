@@ -32,7 +32,7 @@ The Ivory Tower is a standalone desktop co-authoring studio (Electron 44 wrappin
 
 ## Architecture (`v0.3.0`)
 
-Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.2.0` (headless KV-cache metering, `91%+` prefix hit rate, Runaway Cost Circuit Breaker) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
+Eleven composable runtime Studio modules (`packages/dsh-*`, `AGPL-3.0-or-later`) + `dsh-build-tools` (`MIT`) + external MIT companion `dsh-cache-pilot@0.2.0` (headless KV-cache metering & Runaway Cost Circuit Breaker) + zero-fork `apps/ivory-desktop` (Electron 44 wrapping `@deepseek-ai/dsh@0.2.2-rc.5` strictly through public plugin seams):
 
 1. **Shell & Desktop:** `apps/ivory-desktop` + `dsh-ivory-shell`
 2. **Control & Context:** `dsh-regisseur`, `dsh-compaction-studio` + external `dsh-cache-pilot@0.2.0` (`MIT`)

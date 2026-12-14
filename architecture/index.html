@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Architecture — The Ivory Tower (v0.3.0)</title>
-  <meta name="description" content="Technical architecture of The Ivory Tower v0.3.0: 11 runtime Studio modules (AGPL-3.0-or-later), dsh-build-tools (MIT), external MIT companion dsh-cache-pilot@0.2.0 (91%+ KV-cache prefix hit rate), and zero-fork Electron 44 desktop wrapping @deepseek-ai/dsh@0.2.2-rc.5.">
+  <meta name="description" content="Technical architecture of The Ivory Tower v0.3.0: 11 runtime Studio modules (AGPL-3.0-or-later), dsh-build-tools (MIT), external MIT companion dsh-cache-pilot@0.2.0 (headless KV-cache metering &amp; Runaway Cost Circuit Breaker), and zero-fork Electron 44 desktop wrapping @deepseek-ai/dsh@0.2.2-rc.5.">
   <meta name="author" content="Hagbard Celine">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#FAF7F2">
@@ -84,12 +84,12 @@
         <h1 class="subpage-title" data-i18n="arch.title">Eleven runtime modules. One zero-fork architecture.</h1>
 
         <p class="subpage-lead" data-i18n="arch.lead">
-          For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.2.0</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, <code>91%+</code> KV-cache prefix hit rate, and plain local course folders (<code>~/IvoryTower/Courses/</code>).
+          For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.2.0</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, headless KV-cache &amp; cost protection, and plain local course folders (<code>~/IvoryTower/Courses/</code>).
         </p>
 
         <ul class="arch-facts" aria-label="Architecture summary">
           <li data-i18n="arch.f1">11 runtime modules · AGPL-3.0-or-later</li>
-          <li data-i18n="arch.f2">dsh-cache-pilot@0.2.0 · MIT · 91%+ KV-cache hit rate</li>
+          <li data-i18n="arch.f2">dsh-cache-pilot@0.2.0 · MIT · KV-cache &amp; cost guard</li>
           <li data-i18n="arch.f3">Electron 44 · @deepseek-ai/dsh@0.2.2-rc.5 · Zero-Fork</li>
           <li data-i18n="arch.f4">dsh-build-tools · MIT · Local ~/IvoryTower/Courses/</li>
         </ul>
@@ -167,7 +167,7 @@
                   <span class="badge-license badge-mit">MIT · external</span>
                 </div>
                 <p class="module-desc" data-i18n="l2.m3">
-                  External MIT companion package providing headless KV-cache prefix metering (<code>91%+</code> prefix hit rate) and a Runaway Cost Circuit Breaker (spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops).
+                  External MIT companion package providing headless KV-cache prefix metering and a Runaway Cost Circuit Breaker (spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops).
                 </p>
               </li>
             </ul>

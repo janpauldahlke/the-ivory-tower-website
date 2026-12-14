@@ -12,9 +12,9 @@
       "arch.back": "← Back to The Ivory Tower",
       "arch.eyebrow": "Technical Architecture · Zero-Fork on dsh · v0.3.0",
       "arch.title": "Eleven runtime modules. One zero-fork architecture.",
-      "arch.lead": "For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.2.0</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, <code>91%+</code> KV-cache prefix hit rate, and plain local course folders (<code>~/IvoryTower/Courses/</code>).",
+      "arch.lead": "For developers, contributors, and IT teams: The Ivory Tower ships <strong>11 runtime Studio modules</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>), and the external MIT companion <code>dsh-cache-pilot@0.2.0</code>. The desktop shell (<code>apps/ivory-desktop</code>, Electron 44) wraps upstream <code>@deepseek-ai/dsh@0.2.2-rc.5</code> strictly through public plugin seams — zero fork, headless KV-cache &amp; cost protection, and plain local course folders (<code>~/IvoryTower/Courses/</code>).",
       "arch.f1": "11 runtime modules · AGPL-3.0-or-later",
-      "arch.f2": "dsh-cache-pilot@0.2.0 · MIT · 91%+ KV-cache hit rate",
+      "arch.f2": "dsh-cache-pilot@0.2.0 · MIT · KV-cache & cost guard",
       "arch.f3": "Electron 44 · @deepseek-ai/dsh@0.2.2-rc.5 · Zero-Fork",
       "arch.f4": "dsh-build-tools · MIT · Local ~/IvoryTower/Courses/",
 
@@ -31,7 +31,7 @@
       "l2.meta": "2 runtime modules + external MIT companion",
       "l2.m1": "<code>Plan · Build · Review</code> posture guard, APFS <code>.dsh/*</code> write shield, BM25 specialist tool gateway (keeps tool definitions lean for cache stability), and bounded exit gate.",
       "l2.m2": "DE/EN language-preserving 7-section editorial checkpoints for long co-authoring sessions without losing document state or tone.",
-      "l2.m3": "External MIT companion package providing headless KV-cache prefix metering (<code>91%+</code> prefix hit rate) and a Runaway Cost Circuit Breaker (spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops).",
+      "l2.m3": "External MIT companion package providing headless KV-cache prefix metering and a Runaway Cost Circuit Breaker (spend-velocity guard protecting both cloud APIs and local GPUs from runaway loops).",
 
       "l3.title": "3. Craft",
       "l3.meta": "3 runtime modules",
@@ -82,9 +82,9 @@
       "arch.back": "← Zurück zu The Ivory Tower",
       "arch.eyebrow": "Technische Architektur · Zero-Fork auf dsh · v0.3.0",
       "arch.title": "Elf Laufzeit-Module. Eine Zero-Fork-Architektur.",
-      "arch.lead": "Für Entwickler, Mitwirkende und IT-Teams: The Ivory Tower liefert <strong>11 Laufzeit-Studio-Module</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>) sowie den externen MIT-Begleiter <code>dsh-cache-pilot@0.2.0</code>. Die Desktop-App (<code>apps/ivory-desktop</code>, Electron 44) bindet Upstream-<code>@deepseek-ai/dsh@0.2.2-rc.5</code> strikt über öffentliche Plugin-Schnittstellen ein — kein Fork, <code>91%+</code> KV-Cache-Präfix-Trefferquote und lokale Kursordner (<code>~/IvoryTower/Courses/</code>).",
+      "arch.lead": "Für Entwickler, Mitwirkende und IT-Teams: The Ivory Tower liefert <strong>11 Laufzeit-Studio-Module</strong> (<code>packages/dsh-*</code>, <code>AGPL-3.0-or-later</code>), <code>dsh-build-tools</code> (<code>MIT</code>) sowie den externen MIT-Begleiter <code>dsh-cache-pilot@0.2.0</code>. Die Desktop-App (<code>apps/ivory-desktop</code>, Electron 44) bindet Upstream-<code>@deepseek-ai/dsh@0.2.2-rc.5</code> strikt über öffentliche Plugin-Schnittstellen ein — kein Fork, Headless-KV-Cache- &amp; Kostenschutz und lokale Kursordner (<code>~/IvoryTower/Courses/</code>).",
       "arch.f1": "11 Laufzeit-Module · AGPL-3.0-or-later",
-      "arch.f2": "dsh-cache-pilot@0.2.0 · MIT · 91%+ KV-Cache-Quote",
+      "arch.f2": "dsh-cache-pilot@0.2.0 · MIT · KV-Cache- & Kostenschutz",
       "arch.f3": "Electron 44 · @deepseek-ai/dsh@0.2.2-rc.5 · Zero-Fork",
       "arch.f4": "dsh-build-tools · MIT · Lokal ~/IvoryTower/Courses/",
 
@@ -101,7 +101,7 @@
       "l2.meta": "2 Laufzeit-Module + externer MIT-Begleiter",
       "l2.m1": "<code>Planen · Schreiben · Prüfen</code>-Schutzschalter, APFS-<code>.dsh/*</code>-Schreibschutz, BM25-Spezialwerkzeug-Gateway (hält Tool-Definitionen schlank für Cache-Stabilität) und begrenztes Exit-Gate.",
       "l2.m2": "DE/EN-sprachwahrende 7-Abschnitte-Redaktions-Checkpoints für lange Arbeitssitzungen ohne Verlust von Dokumentzustand oder Tonalität.",
-      "l2.m3": "Externes MIT-Begleitpaket für Headless-KV-Cache-Präfix-Messung (<code>91%+</code> Präfix-Trefferquote) und Kosten-Schutzschalter (Spend-Velocity-Wächter für Cloud-APIs und lokale GPUs gegen Endlosschleifen).",
+      "l2.m3": "Externes MIT-Begleitpaket für Headless-KV-Cache-Präfix-Messung und Kosten-Schutzschalter (Spend-Velocity-Wächter für Cloud-APIs und lokale GPUs gegen Endlosschleifen).",
 
       "l3.title": "3. Setzerei & Grafik (Craft)",
       "l3.meta": "3 Laufzeit-Module",
